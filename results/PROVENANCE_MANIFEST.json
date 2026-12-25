@@ -1,0 +1,50 @@
+{
+  "panel": {
+    "path": "data/analysis_panel.parquet",
+    "sha256": "643f4f9733f4e9629b7bb7a553f0842db9de5108ad568287e9b62daa2e8b3c8c"
+  },
+  "config": {
+    "path": "prereg/REGISTERED.json",
+    "sha256": "454555cd21f461a3c4743683881b8fadd516714c45403357a8d316866aaad11f"
+  },
+  "code": {
+    "code/load_kis_escape_exit.py": "6f2d3b96707a247dea305fec7984200f6aa023e87ba73b676b370bf693366108",
+    "code/merge_external.py": "64f902ad387effa48a836ec23f61234d1600d2e6f6dc13b63fe20396553a7b84",
+    "code/analysis_prereg.py": "90ac6d1f7ef9069b6fbea971d20a0e1165c8431f5dd7c78f81d85c2ca2e031e7",
+    "code/robustness_gap_proxy.py": "185017e5d9e26b9699751efc5b1ef8e6f4d0847971fa69182a7ad6e071aa434d",
+    "code/robustness_threat_residual.py": "ec622a9a6f47873d7ccdc49bb2e037cd99c3bd0b9a2124a72ad99848c646f4d7",
+    "code/sensitivity_round6.py": "549b9730195df6581b4e871b989e2dca1c356091eb56d04d6804711a2fd805d8",
+    "code/descriptives.py": "eb3b034c505499bde16ac50f682188d78beda5ed0b2c2086a6832eaacf7accf2",
+    "code/make_threeway_table.py": "a91c6916bda0cfdac02904930b9b67469ae15c418e4c669db7f4f655b34605c2",
+    "code/jtt_scope_checks.py": "57f29085316fed52103c94d5331893ae9e42310463dd3bb240703d4d3bd3f933",
+    "code/ksic_concordance_check.py": "c399cd0a5fa2962c307b7e3012b19435eeec3f189dd0a1b0b46b5ddd2aa08f71",
+    "agent_experiment/code_transcripts.py": "03113e96352dd11d5b10b6fd1924882fc1dfeea4b1776d900b91c8936c96eeea",
+    "code/model_check.py": "008b4982a9c8c70c051277917f7943be868609bd01ef70e3a465bdc6aaff763d",
+    "code/pipeline_integrity_controls.py": "9814cedd4c80c812e2d6bfade3a74750c29fdde0505f33396028ad42369d1bba"
+  },
+  "results": {
+    "results/01_build_summary.json": "c38b793227203b226b20972cf82fa42ba27211cfd9e7999316469977d1646ed7",
+    "results/02_marginals.json": "776d76b16d071c49bae3adbba42d816eb9d91cf1873b090a58f6add8c6d230c6",
+    "results/03_model_predictions.json": "2b5f5d40278cf8951fa8904ec12f0fbdef2bbe6b0d22a39f5117897174a7a90f",
+    "results/03_model_predictions_rungrid_raw.json": "fa2f0186a519a803ee71887efad30d86ab9210f34ab4df452cb7927c1b14292a",
+    "results/04_agent_stage_a.json": "a99cfde55d63c196c9735048fd01b578376d4ae53ad274682c57e73f62e8053e",
+    "results/05_agent_stage_b.json": "2307fd23c9e558c22178a3e69115eb439d170c2627545b1d996d26a2dbfbb698",
+    "results/06_external_merge.json": "fd791e58437f789033ffbd4cb0b3449fc9a7071d15e515fd7d1b7131504736c1",
+    "results/06_kis_main.json": "daff01b3853764fc23e894ffe1b995d5a0be2eb64f78715952b53e0663548aef",
+    "results/06_threeway_table.json": "ec9cd3125f651b2908c67c45456017bb59176ee9f41358e081c9851bd5d1c423",
+    "results/06b_entry_rate_extremes.json": "a94412d66dcf6fe35692c99307b261ac15efed1a7ffaaa3ef65622062a12c00c",
+    "results/07_kis_exploratory.json": "1e3bedec70b4c91e2f0c8be5fe6d322098bf993a24f2f90d8df644762f06cef5",
+    "results/07b_robustness_gap_proxy.json": "dad5180337d04abbcbffb60493bfb49dab8129d6869f632683107c875ca355b6",
+    "results/07c_sector_gap_counts.json": "6c8565a7c0b04986c5b6e6f6a40e11955affd043ce7dd030777ec62c9cef9ed0",
+    "results/07d_robustness_threat_residual.json": "b5309c587ac608368ac47510dbe24594aeb57bc791fba1a24b2868aa84af6943",
+    "results/08_transcript_codes.json": "9742a1fad91381843336c7b64709be25cc15dab465846215b6f60bb4334a1bfc",
+    "results/08b_transcript_judge_shares.json": "9acf90ab3f2eb21ea0d76d7dbbdf2ef2c9c8aceb9bb2ae1984ca378874f593ce",
+    "results/08c_example_reasons.json": "bc8f6413e56e86dcbd8199c4a74d669277efcf625a34e86fc49de198518628f2",
+    "results/09_persona_redaction.json": "54048d2d5b8bc38c0b7e27b37813433f09f1142a44ea2a4b92a7d78ad2057ccf",
+    "results/10_sensitivity_round6.json": "01ad0feb63a88e19068f35e13758e169c5090dc1de930178ad3c07f16c1173ee",
+    "results/11_descriptives.json": "36452b962cd1041fa92e2f4539baab7b333f3fc93ad0c80216e972f44fdf422f",
+    "results/12_jtt_scope_checks.json": "f1d99da6b8dcd3e97ca2dc473594086e9f494bf288d8d0a6886e6a404e902c62",
+    "results/13_ksic_concordance.json": "266c5596056f008b3a1db715ade7c8e9bc08c9378c3eddcda4b11be32503df59",
+    "results/model_check.json": "46ae0ebc56f0ff5c603dd5b6533c0e68c5074ebcccd16c8adb6c864d611d8540"
+  }
+}

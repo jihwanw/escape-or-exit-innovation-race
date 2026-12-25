@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "claim": "H1",
+      "route_a": 0.01439914849655101,
+      "route_b": 0.014399148496551065,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H2",
+      "route_a": 0.005663548102984171,
+      "route_b": 0.005663548102984178,
+      "abs_diff": 6.938893903907228e-18,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H2_objective",
+      "route_a": 0.11192854793572543,
+      "route_b": 0.11192854793572538,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H3",
+      "route_a": -0.0033464099658972405,
+      "route_b": -0.0033464099658972457,
+      "abs_diff": 5.204170427930421e-18,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H4",
+      "route_a": 0.010107473640022596,
+      "route_b": 0.01010747364002268,
+      "abs_diff": 8.326672684688674e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H5",
+      "route_a": 0.027948912330530623,
+      "route_b": 0.02794891233053061,
+      "abs_diff": 1.3877787807814457e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H6",
+      "route_a": -0.04182045334351813,
+      "route_b": -0.041820453343518915,
+      "abs_diff": 7.840950111415168e-16,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    }
+  ]
+}

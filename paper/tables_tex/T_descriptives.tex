@@ -1,0 +1,39 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{p{6.4cm} rrrrr rrrrr}
+\toprule
+ & \multicolumn{5}{c}{Pre-emption sample (all firms, n = 16,594)} & \multicolumn{5}{c}{Abandonment sample (innovation-active, n = 7,987)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+Variable & Mean & SD & P25 & Median & P75 & Mean & SD & P25 & Median & P75 \\
+\midrule
+Lead-time protection (pre-emption), 0/1 & 0.044 & 0.205 & 0.000 & 0.000 & 0.000 & 0.071 & 0.257 & 0.000 & 0.000 & 0.000 \\
+Innovation activity abandoned or suspended, 0/1 & n/a & n/a & n/a & n/a & n/a & 0.071 & 0.257 & 0.000 & 0.000 & 0.000 \\
+Abandoned, no activity completed (IA1 = 0), 0/1 & n/a & n/a & n/a & n/a & n/a & 0.025 & 0.157 & 0.000 & 0.000 & 0.000 \\
+Abandoned, nothing completed or ongoing (IA1 = IA2 = 0), 0/1 & n/a & n/a & n/a & n/a & n/a & 0.018 & 0.133 & 0.000 & 0.000 & 0.000 \\
+Perceived entry threat, raw item (0 to 5) & 2.137 & 1.353 & 1.000 & 2.000 & 3.000 & 2.319 & 1.339 & 2.000 & 3.000 & 3.000 \\
+Perceived entry threat, registered residual & 0.000 & 1.005 & -0.584 & 0.026 & 0.582 & 0.039 & 1.032 & -0.598 & 0.060 & 0.660 \\
+Industry enterprise birth rate (\%) & 10.6 & 4.7 & 7.2 & 8.7 & 14.8 & 10.5 & 4.7 & 6.7 & 8.3 & 13.8 \\
+Dedicated R\&D staff share of regular employees (\%) & 3.9 & 8.5 & 0.0 & 0.0 & 5.0 & 7.7 & 10.7 & 0.0 & 5.0 & 10.0 \\
+Gap group 0: no dedicated R\&D staff, 0/1 & 0.628 & 0.483 & 0.000 & 1.000 & 1.000 & 0.292 & 0.455 & 0.000 & 0.000 & 1.000 \\
+Gap group 1: positive share at or below the cell median, 0/1 & 0.209 & 0.406 & 0.000 & 0.000 & 0.000 & 0.388 & 0.487 & 0.000 & 0.000 & 1.000 \\
+Gap group 2: share above the cell median, 0/1 & 0.163 & 0.369 & 0.000 & 0.000 & 0.000 & 0.320 & 0.467 & 0.000 & 0.000 & 1.000 \\
+Regular employees (number) & 264 & 1230 & 18 & 47 & 186 & 411 & 1391 & 28 & 110 & 320 \\
+Log regular employees & 4.158 & 1.505 & 2.890 & 3.850 & 5.226 & 4.684 & 1.555 & 3.332 & 4.700 & 5.768 \\
+Firm age (years) & 20.6 & 13.8 & 10.0 & 18.0 & 27.0 & 22.5 & 14.5 & 12.0 & 20.0 & 29.0 \\
+Domestic business-group affiliate, 0/1 & 0.133 & 0.339 & 0.000 & 0.000 & 0.000 & 0.201 & 0.401 & 0.000 & 0.000 & 0.000 \\
+Foreign business-group affiliate, 0/1 & 0.017 & 0.130 & 0.000 & 0.000 & 0.000 & 0.019 & 0.136 & 0.000 & 0.000 & 0.000 \\
+Listed (KOSPI, KOSDAQ or KONEX), 0/1 & 0.087 & 0.282 & 0.000 & 0.000 & 0.000 & 0.152 & 0.359 & 0.000 & 0.000 & 0.000 \\
+Response-propensity index (mean of the eight items) & 1.933 & 0.943 & 1.250 & 2.000 & 2.625 & 2.075 & 0.918 & 1.375 & 2.125 & 2.750 \\
+Portfolio breadth (number of the five other activity types) & n/a & n/a & n/a & n/a & n/a & 2.177 & 0.941 & 2.000 & 2.000 & 3.000 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize Unweighted statistics of the registered models' estimation samples after listwise deletion (the rows of the confirmatory and coefficient tables of Section 5). The abandonment outcomes and portfolio breadth are defined for innovation-active firms only (n/a in the other cells). The perceived-threat residual has mean zero within wave over all firms; its mean in the innovation-active subsample is not zero. Items and codings: the variable table and Section 3. }
+\end{document}

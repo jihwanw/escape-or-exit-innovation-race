@@ -1,0 +1,190 @@
+{
+  "built": "2026-12-24 13:51 KST",
+  "panel_sha256": "643f4f9733f4e9629b7bb7a553f0842db9de5108ad568287e9b62daa2e8b3c8c",
+  "panel_rows": 16595,
+  "panel_columns": 133,
+  "unit_key": [
+    "wave",
+    "firm_id"
+  ],
+  "duplicate_unit_keys": 0,
+  "model_rows": {
+    "preempt": 16594,
+    "quit": 7987
+  },
+  "expected_model_rows": {
+    "preempt": 16594,
+    "quit": 7987
+  },
+  "design_rank": {
+    "preempt_perceived": {
+      "n": 16594,
+      "columns": 70,
+      "rank": 70,
+      "condition_number": 241.49471989916128,
+      "status": "PASS"
+    },
+    "quit_perceived": {
+      "n": 7987,
+      "columns": 71,
+      "rank": 71,
+      "condition_number": 273.98983592524576,
+      "status": "PASS"
+    },
+    "preempt_entry_rate": {
+      "n": 16594,
+      "columns": 70,
+      "rank": 70,
+      "condition_number": 857.0245981542226,
+      "status": "PASS"
+    },
+    "quit_entry_rate": {
+      "n": 7987,
+      "columns": 71,
+      "rank": 71,
+      "condition_number": 1077.0118600937572,
+      "status": "PASS"
+    }
+  },
+  "headline_crosschecks": [
+    {
+      "claim": "H1",
+      "route_a": 0.01439914849655101,
+      "route_b": 0.014399148496551065,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H2",
+      "route_a": 0.005663548102984171,
+      "route_b": 0.005663548102984178,
+      "abs_diff": 6.938893903907228e-18,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H2_objective",
+      "route_a": 0.11192854793572543,
+      "route_b": 0.11192854793572538,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H3",
+      "route_a": -0.0033464099658972405,
+      "route_b": -0.0033464099658972457,
+      "abs_diff": 5.204170427930421e-18,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H4",
+      "route_a": 0.010107473640022596,
+      "route_b": 0.01010747364002268,
+      "abs_diff": 8.326672684688674e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H5",
+      "route_a": 0.027948912330530623,
+      "route_b": 0.02794891233053061,
+      "abs_diff": 1.3877787807814457e-17,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "claim": "H6",
+      "route_a": -0.04182045334351813,
+      "route_b": -0.041820453343518915,
+      "abs_diff": 7.840950111415168e-16,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    }
+  ],
+  "known_answer": {
+    "H1_abs_error": 0.001997691156429164,
+    "H2_abs_error": 0.005835684927970285,
+    "H5_abs_error": 0.01377408571356753,
+    "status": "PASS"
+  },
+  "panel_tests_status": "PASS",
+  "look_ahead_violations": [],
+  "finite_results": {
+    "results/01_build_summary.json": true,
+    "results/02_marginals.json": true,
+    "results/03_model_predictions.json": true,
+    "results/03_model_predictions_rungrid_raw.json": true,
+    "results/04_agent_stage_a.json": true,
+    "results/05_agent_stage_b.json": true,
+    "results/06_external_merge.json": true,
+    "results/06_kis_main.json": true,
+    "results/06_threeway_table.json": true,
+    "results/06b_entry_rate_extremes.json": true,
+    "results/07_kis_exploratory.json": true,
+    "results/07b_robustness_gap_proxy.json": true,
+    "results/07c_sector_gap_counts.json": true,
+    "results/07d_robustness_threat_residual.json": true,
+    "results/08_transcript_codes.json": true,
+    "results/08b_transcript_judge_shares.json": true,
+    "results/08c_example_reasons.json": true,
+    "results/09_persona_redaction.json": true,
+    "results/10_sensitivity_round6.json": true,
+    "results/11_descriptives.json": true,
+    "results/12_jtt_scope_checks.json": true,
+    "results/13_ksic_concordance.json": true,
+    "results/model_check.json": true
+  },
+  "controls": {
+    "calendar_outcome_alignment": {
+      "status": "PASS",
+      "detail": "Repeated cross-sections; each outcome, perception and control is tied to the same stated three-year wave reference period. No row shift or forward outcome is used."
+    },
+    "factor_outcome_alignment": {
+      "status": "PASS",
+      "detail": "Not applicable: no return or factor data enter this paper."
+    },
+    "missingness_semantics": {
+      "status": "PASS",
+      "detail": "Panel test T4 passes; routed items remain missing outside their eligible samples and undocumented sentinels are missing, not zero."
+    },
+    "delisting_returns": {
+      "status": "PASS",
+      "detail": "Not applicable: no securities or returns enter this paper."
+    },
+    "formation_eligibility_no_future": {
+      "status": "PASS",
+      "detail": "No forecasting formation design. The abandonment estimand is explicitly conditional on innovation activity during the same reference period; no later outcome defines eligibility."
+    },
+    "design_matrix_rank": {
+      "status": "PASS",
+      "detail": "All four registered main-model design matrices have full column rank."
+    },
+    "known_answer": {
+      "status": "PASS",
+      "detail": "Synthetic planted coefficients recovered within 0.02."
+    },
+    "headline_two_route": {
+      "status": "PASS",
+      "detail": "Seven headline estimates match an independent NumPy least-squares implementation."
+    },
+    "expected_range_bug_first": {
+      "status": "PASS",
+      "detail": "Expected signs, MDEs and kill rules were fixed before outcome-treatment analysis and are preserved in the registration and expected-range memo."
+    },
+    "legacy_contamination": {
+      "status": "PASS",
+      "detail": "Every trusted field result declares the canonical panel hash; diagnostic and discarded-vignette files are excluded from manuscript claims."
+    },
+    "result_json_finite": {
+      "status": "PASS",
+      "detail": "All trusted result JSON files contain finite numbers; an undefined kappa is represented as null and prints as n/a."
+    },
+    "independent_recomputation": {
+      "status": "PASS",
+      "detail": "Independent design construction and NumPy estimation reproduce every headline coefficient."
+    }
+  }
+}

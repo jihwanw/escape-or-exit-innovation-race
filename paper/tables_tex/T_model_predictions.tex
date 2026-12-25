@@ -1,0 +1,35 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{l p{7.2cm} r r r r l}
+\toprule
+Prediction & Statement (threat version, $\theta$: 0 $\to$ 0.7) & Grid points & Informative (\%) & Sign holds (\%) & Monotone (\%) & Candidate \\
+\midrule
+P1 & Threat raises leader acceleration (leader one stage from completion) & 576 & 50 & 100 & 95 & yes \\
+P1\_all & Threat raises leader acceleration (all leaders) & 1,152 & 49 & 52 & 48 & no \\
+P1\_far & Threat raises leader acceleration (leader $\geq$ 2 stages away) & 576 & 48 & 3 & 3 & no \\
+P2 & Threat raises laggard quitting & 1,152 & 30 & 100 & 100 & yes \\
+P2\_far & Threat raises laggard quitting (laggard $\geq$ 2 away) & 1,152 & 30 & 100 & 100 & yes \\
+P3 & Quit effect of threat: laggard $>$ leader & 1,152 & 54 & 54 & 52 & no \\
+P3\_near & Quit effect: laggard $>$ leader (near) & 576 & 44 & 100 & 100 & yes \\
+P4 & Acceleration effect: leader $>$ laggard & 1,152 & 67 & 66 & 60 & no \\
+P4\_near & Acceleration effect: leader $>$ laggard (near) & 576 & 74 & 100 & 94 & yes \\
+P7 & Laggard quits more than leader (level inequality, averaged over $\theta$) & 1,152 & 97 & 100 & 100 & yes \\
+P8 & Threat raises leader's first-launch probability & 1,152 & 70 & 63 & 63 & no \\
+P8\_near & Threat raises first-launch (near) & 576 & 74 & 100 & 100 & yes \\
+\midrule
+P1 (uncond.) & Threat raises leader acceleration with realised entries mixed into the outcome (unconditional version, leader one stage from completion; the basis of H6). End-point sign over all points: rises 9\%, flat 7\%, falls 84\%. & 576 & n/a & n/a & n/a & no$^{\dagger}$ \\
+P2 (uncond.) & Threat raises laggard quitting with realised entries mixed into the outcome (unconditional version; the basis of the objective half of H2). End-point sign over all points: rises 31\%, flat 68\%, falls 1\%. & 1,152 & n/a & n/a & n/a & n/a$^{\ddagger}$ \\
+P2L\_far (threat) & Leader's abandonment probability as $\theta$ rises, leaders two or more stages from completion (threat version; reported in Section 2.4, no direction registered). End-point sign over all points: rises 53\%, flat 47\%, falls 0\%. & 576 & n/a & n/a & n/a & n/a$^{\ddagger}$ \\
+P2L\_far (uncond.) & Leader's abandonment probability as $\theta$ rises, leaders two or more stages from completion (uncond. version; reported in Section 2.4, no direction registered). End-point sign over all points: rises 73\%, flat 27\%, falls 0\%. & 576 & n/a & n/a & n/a & n/a$^{\ddagger}$ \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize Grid: 1,152 parameter points $\times$ 6 $\theta$ values $\times$ 3 equilibrium-selection rules (parameter values, start positions and constraints in Table A.1); shares under the main (joint-payoff) rule. For a comparative static, `informative' = the outcome at $\theta$ = 0.7 differs from the outcome at $\theta$ = 0 by more than $10^{-6}$; `sign holds' = the end-point difference has the predicted sign, among informative points; `monotone' = every step between adjacent $\theta$ values is weakly in the predicted direction and the path is not flat, so at least one step is strict, among points whose path is not flat under that criterion (its denominator can exceed the end-point `informative' set because a path may return to its starting value or move by less than the end-point tolerance). P7 is a level inequality, not a slope: the laggard's abandonment probability minus the leader's, averaged over the six $\theta$ values, is `informative' when non-zero and `holds' when positive. Candidate = sign holds $\geq$ 90\% of the end-point informative points and monotone $\geq$ 50\% of the step-wise non-flat points, end-point informative points $\geq$ 20\% of the domain, and sign holds $\geq$ 90\% under the leader- and follower-preferred rules as well; for P7 the two shares coincide because the classified quantity is the single averaged difference, so the monotone criterion is not a separate test there. The rows below the rule report raw end-point shares over all points in the domain; informative-point shares were not computed for these versions. P1 (uncond.) is the unconditional version of P1 on which H6 rests ($^{\dagger}$ not a candidate as a rise, and registered as `not +', no rise); P2 (uncond.) is the unconditional version of P2, quoted in Section 2.4 for the laggard's abandonment rising in both versions and the basis of the objective half of H2, which extends the registered P2 to the entry rate without a separate screen; the two P2L\_far rows are the far leader's abandonment static quoted in Section 2.4 ($^{\ddagger}$ not evaluated as candidates; H2 is registered from the threat version P2 and no direction was registered for P2L\_far). }
+\end{document}

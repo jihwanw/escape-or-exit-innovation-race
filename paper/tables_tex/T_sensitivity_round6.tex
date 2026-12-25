@@ -1,0 +1,80 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\scriptsize
+\newsavebox{\tba}\sbox{\tba}{%
+\begin{tabular}{p{4.6cm} l r l r r l r}
+\toprule
+\multicolumn{8}{l}{\textbf{(a) The six registered tests under two cluster definitions}} \\
+\midrule
+Hypothesis & Cluster definition & Estimate & Wild CI & $p$ & Holm & Label & No. of clusters \\
+\midrule
+H1: threat $\times$ above-median R\&D-staff group $\to$ lead-time protection & industry $\times$ wave (registered) & +0.0144 & [+0.0019, +0.0266] & 0.016 & 0.064 & directional & 114 \\
+ & industry (sensitivity) & +0.0144 & [+0.0028, +0.0249] & 0.010 & 0.040 & supported & 57 \\
+H2: threat $\times$ no-R\&D-staff group $\to$ abandonment & industry $\times$ wave (registered) & +0.0057 & [-0.0095, +0.0204] & 0.209 & 0.418 & directional & 112 \\
+ & industry (sensitivity) & +0.0057 & [-0.0111, +0.0219] & 0.236 & 0.472 & directional & 57 \\
+H2 (objective): entry rate $\times$ no-R\&D-staff group $\to$ abandonment & industry $\times$ wave (registered) & +0.1119 & [-0.0299, +0.2601] & 0.072 & n/a & n/a & 112 \\
+ & industry (sensitivity) & +0.1119 & [-0.0633, +0.2896] & 0.104 & n/a & n/a & 57 \\
+H3 abandonment-slope difference: no staff $-$ above median & industry $\times$ wave (registered) & -0.0033 & [-0.0206, +0.0128] & 0.675 & 0.675 & not supported & 112 \\
+ & industry (sensitivity) & -0.0033 & [-0.0211, +0.0132] & 0.640 & 0.640 & not supported & 57 \\
+H4 protection-slope difference: above median $-$ no staff & industry $\times$ wave (registered) & +0.0101 & [-0.0024, +0.0230] & 0.056 & 0.168 & directional & 114 \\
+ & industry (sensitivity) & +0.0101 & [-0.0002, +0.0202] & 0.029 & 0.087 & directional & 57 \\
+H5 abandonment level: no staff $-$ above median & industry $\times$ wave (registered) & +0.0279 & [+0.0049, +0.0497] & 0.007 & 0.035 & supported & 112 \\
+ & industry (sensitivity) & +0.0279 & [+0.0057, +0.0487] & 0.007 & 0.035 & supported & 57 \\
+H6 entry rate $\times$ above-median group $\to$ protection (TOST) & industry $\times$ wave (registered) & -0.0418 & [-0.0953, +0.0146] (90\%) & 0.210 (2-s.) & n/a & inconclusive & 114 \\
+ & industry (sensitivity) & -0.0418 & [-0.0984, +0.0194] (90\%) & 0.204 (2-s.) & n/a & inconclusive & 57 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tba}
+\par\vspace{6pt}
+\newsavebox{\tbb}\sbox{\tbb}{%
+\begin{tabular}{p{5.2cm} p{5.6cm} p{5.6cm}}
+\toprule
+\multicolumn{3}{l}{\textbf{(b) Pre-emption model: all firms (registered) and innovation-active firms only (sensitivity)}} \\
+\midrule
+Quantity & All firms (registered) & Innovation-active firms \\
+\midrule
+H1: frontier threat slope $b_2$ & +0.0144 [+0.0019, +0.0266]; $p$ = 0.016 & +0.0139 [+0.0005, +0.0281]; $p$ = 0.021 \\
+H4: $b_2 - b_0$ & +0.0101 [-0.0024, +0.0230]; $p$ = 0.056 & +0.0068 [-0.0079, +0.0206]; $p$ = 0.177 \\
+H6: frontier entry-rate slope (TOST) & -0.0418 [-0.0953, +0.0146] (90\%); $p$ = 0.210 (2-s.) & -0.1167 [-0.2452, +0.0041] (90\%); $p$ = 0.131 (2-s.) \\
+Label & directional / directional / inconclusive (registered) & n/a / n/a / inconclusive (H1, H4 not labelled: two tests, no Holm) \\
+Threat slope, no-R\&D-staff group (SE) & +0.0043 (0.0023) & +0.0071 (0.0047) \\
+Threat slope, middle group (SE) & +0.0101 (0.0064) & +0.0085 (0.0070) \\
+Threat slope, high-R\&D-staff group (SE) & +0.0144 (0.0063) & +0.0139 (0.0066) \\
+Mean of outcome; N / clusters & 0.0442; 16,594 / 114 & 0.0712; 7,987 / 112 \\
+Firms by gap group (0 / 1 / 2) & n/a & 2,330 / 3,098 / 2,559 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tbb}
+\par\vspace{6pt}
+\newsavebox{\tbc}\sbox{\tbc}{%
+\begin{tabular}{p{5.6cm} r r p{5.4cm}}
+\toprule
+\multicolumn{4}{l}{\textbf{(c) H5 intercept contrast $a_0 - a_2$ (cluster-robust SE) as covariate blocks are added}} \\
+\midrule
+Step & Pooled & Manufacturing & Regressors (design columns) \\
+\midrule
+Raw abandonment rate, no-R\&D-staff group (\%) & 5.8 (n = 2,330) & 5.1 (n = 453) & n/a \\
+Raw abandonment rate, middle group (\%) & 7.9 (n = 3,098) & 9.4 (n = 2,278) & n/a \\
+Raw abandonment rate, high-R\&D-staff group (\%) & 7.3 (n = 2,559) & 8.8 (n = 1,986) & n/a \\
+Raw rate difference, no-R\&D-staff $-$ high-R\&D-staff & -0.0160 & -0.0368 & n/a \\
+\midrule
+0. raw: group dummies only (no slopes, no controls, no fixed effects) & -0.0160 (0.0153) & -0.0368 (0.0177) & 1, $g_0$, $g_2$ \\
+1. + treatment slopes by group ($a_0 - a_2$ at a residual of zero) & -0.0167 (0.0151) & -0.0375 (0.0174) & previous + $x g_0$, $x g_1$, $x g_2$ \\
+2. + wave effects & +0.0128 (0.0094) & -0.0218 (0.0138) & previous + wave FE \\
+3. + industry effects & +0.0214 (0.0108) & -0.0046 (0.0139) & previous + industry FE \\
+4. + size, age & +0.0233 (0.0103) & -0.0009 (0.0138) & previous + log employees, log(1 + age) \\
+5. + affiliation, listing & +0.0222 (0.0103) & -0.0017 (0.0138) & previous + domestic group, foreign group, listed \\
+6. + response-propensity index & +0.0273 (0.0104) & +0.0069 (0.0139) & previous + response-propensity index \\
+7. + portfolio breadth (registered model) & +0.0279 (0.0106) & +0.0115 (0.0146) & previous + portfolio breadth \\
+\midrule
+N (registered model's rows) & 7,987 & 4,717 & n/a \\
+\bottomrule
+\end{tabular}}
+\usebox{\tbc}
+\par\vspace{3pt}\parbox{\wd\tba}{\footnotesize Post-registration sensitivity analyses; the registered analysis is unchanged, and the labels printed in the `industry (sensitivity)' rows of panel (a) and in panel (b) are the registered decision rule applied to sensitivity $p$-values, not registered decisions. Panel (a): same rows and models as Table 8; the industry rows cluster on the two-digit industry, so both waves of an industry fall in one cluster (57 clusters against 114 / 112 industry $\times$ wave cells); wild cluster bootstrap-$t$, 999 draws, Holm across H1 to H5; for H6 the interval is the 90\% interval read by the equivalence rule and $p$ the two-sided value for a zero slope. Panel (b): the registered pre-emption specification (controls, fixed effects, industry $\times$ wave clusters, 999 draws) estimated on innovation-active firms only, the population of the abandonment models; H1 and H4 carry one-sided wild $p$-values without Holm adjustment (two tests) and no label; the H6 label applies the registered equivalence rule to the 90\% interval. Panel (c): the abandonment model's intercept contrast $a_0 - a_2$ re-estimated on the registered model's listwise-deleted rows as regressors are added in the order shown; the regressors of every step are listed ($g_0$, $g_2$ group dummies with the middle group as reference, $x$ the perceived-threat residual, so $x g_k$ are the treatment slopes by group). Step 0 contains the group dummies alone and equals the raw rate difference exactly; from step 1 on, the contrast is read at a residual of zero; the last step is the registered model. Point estimates with cluster-robust standard errors (industry $\times$ wave), no bootstrap. Step 0 and the regressor column correct an earlier row that already carried the treatment slopes but was labelled as raw; panels (a) and (b) are unchanged. }
+\end{document}

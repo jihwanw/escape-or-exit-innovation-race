@@ -1,0 +1,29 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{l p{6.4cm} r r r r r r}
+\toprule
+Sector & R\&D-staff group & Firms & Pre-emption events & Rate (\%) & Innovation-active firms & Quit events & Rate (\%) \\
+\midrule
+Manufacturing & 0: no dedicated R\&D staff (laggard) & 3,891 & 114 & 2.9 & 453 & 23 & 5.1 \\
+ & 1: positive share, at or below cell median (middle) & 2,608 & 207 & 7.9 & 2,278 & 214 & 9.4 \\
+ & 2: above cell median (frontier) & 2,096 & 222 & 10.6 & 1,986 & 174 & 8.8 \\
+\midrule
+Services & 0: no dedicated R\&D staff (laggard) & 6,538 & 165 & 2.5 & 1,878 & 111 & 5.9 \\
+ & 1: positive share, at or below cell median (middle) & 854 & 14 & 1.6 & 820 & 32 & 3.9 \\
+ & 2: above cell median (frontier) & 608 & 11 & 1.8 & 573 & 14 & 2.4 \\
+\midrule
+Pooled & 0: no dedicated R\&D staff (laggard) & 10,429 & 279 & 2.7 & 2,331 & 134 & 5.7 \\
+ & 1: positive share, at or below cell median (middle) & 3,462 & 221 & 6.4 & 3,098 & 246 & 7.9 \\
+ & 2: above cell median (frontier) & 2,704 & 233 & 8.6 & 2,559 & 188 & 7.3 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize Unweighted counts over the four waves. Pre-emption = lead-time protection (block 2, item 8), defined for all firms; quit = abandoned or suspended innovation activity (block 11, item 3), defined for innovation-active firms (any `yes' among the six block-11 items). Gap groups as registered: share of dedicated R\&D staff among regular employees, ranked within industry (two-digit) and wave. Pooled rows are sums of the two sectors. }
+\end{document}

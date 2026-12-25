@@ -1,0 +1,142 @@
+% Supplementary information for The Journal of Technology Transfer submission. Material supporting the computational benchmark
+% rather than the review moved here from main.tex Appendices C (design history, refusals, cell shares, prompts, vocabulary, rubric,
+% judge shares) and F (disclosure control)). Build after main: pdflatex supplementary; pdflatex main; pdflatex supplementary.
+\documentclass[12pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\newif\ifanon \ifdefined\ANONYMOUS\anontrue\fi
+% Public reproduction package identifiers (not statistics; the code archive is described in the Data availability section)
+\newcommand{\RepoURL}{https://github.com/jihwanw/escape-or-exit-innovation-race}
+\newcommand{\RepoReleaseTag}{v2.0-jtt-submission}
+% Archive DOI: by the author's decision (2026-11-14) the Zenodo archive of the release tag is created on acceptance; no DOI is printed before then.
+\newcommand{\OSFReviewCopyURL}{https://osf.io/sndqt/}  % anonymised review component; the view-only key is appended by review_links.tex (local file). Without the key the page returns 401.
+\input{review_links} % local file, excluded from the public package: \renewcommand of the review link
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern} % Type 1 Latin Modern: without it the T1 Computer Modern text was embedded as Type 3 bitmaps and pdftotext dropped the fi/fl ligatures (2026-11-11)
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{pdflscape}
+\usepackage{url}
+\usepackage{xr-hyper}
+\usepackage[hidelinks]{hyperref}
+\externaldocument[M-]{main}
+% Long URLs carrying a view-only key: allow a line break after any character so the key is never clipped at the margin
+% (printed text was cut at the right margin while the link annotation stayed complete; cross-review run 6, OpenAI 8, 2026-11-14).
+\newcommand{\LongUrl}[1]{\begingroup\expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9\do\-}\url{#1}\endgroup}
+\hypersetup{pdftitle={Supplementary Material: Entry Threat and Two Margins of Incumbent Innovation: Preemption and Project Abandonment in Korean Firms}}  % keep identical to \title{} below
+\ifanon\hypersetup{pdfauthor={}}\else\hypersetup{pdfauthor={Jihwan Woo}}\fi
+
+\input{numbers}
+
+\renewcommand{\thesection}{S\arabic{section}}
+\makeatletter\renewcommand{\p@section}{Supplementary Section~}\renewcommand{\p@subsection}{Supplementary Section~}\makeatother
+\renewcommand{\thetable}{S.\arabic{table}}
+\renewcommand{\thefigure}{S.\arabic{figure}}
+\renewcommand{\theequation}{S.\arabic{equation}}
+\begin{document}
+\begin{center}{\large\bfseries Supplementary Material}\\[6pt]
+{\bfseries Entry Threat and Two Margins of Incumbent Innovation: Preemption and Project Abandonment in Korean Firms}
+\end{center}
+\vspace{1em}
+\noindent This document accompanies the manuscript and is cited there as Supplementary Sections S1 to S10 and Tables S.1 to S.3. Section, appendix, table and equation numbers without the prefix S refer to the manuscript.
+
+\section{Concept and measurement cross-reference}
+The manuscript's Data and measurement section and Table~\ref{M-tab:variables} give the conceptual and operational definitions, source roles and application locations for abandoned or suspended innovation activity, lead-time protection, perceived entry threat, the R\&D-staff grouping, industry birth rates, the response-propensity index, portfolio breadth, the computational benchmark, its two stages and the pre-registration labels. The supplementary sections below document the computational protocol and disclosure controls; they do not redefine those quantities.
+
+\section{Design history: two discarded vignettes}
+\label{app:design}
+
+The registered vignette is the third version, and the two earlier versions are documented with their logs because each produced a result at a ceiling, and in each case the cause was in the template. The first version told the race qualitatively, with a large reward for launching first and no concrete costs, second prize or value of stopping; in a pilot of \VOnePilotCalls{} calls the two models chose acceleration in \VOneAccelMinPct\% to \VOneAccelMaxPct\% of cells, a ceiling that left nothing for the treatments to move. The second version added qualitative costs (`borrow about 40\% of the annual R\&D budget'), described the second prize as `barely covering the remaining development cost' and used a head-office move as the placebo attribute. In the full run of \VTwoCalls{} calls it produced a second ceiling, abandonment in \VTwoGapZeroQuitMin{} to \VTwoGapZeroQuitMax{} of the laggard cells, because the second-prize wording was an approximation written by hand and understated what the environment pays (\EnvPrizeSecondBn{} billion won against at most \EnvPeriods{} periods of the \EnvContinueCostBn{} billion continuing cost). It also produced an apparent placebo effect. The first summary used a marginal contrast over all cells; the placebo had been randomised within persona and cell and its share happened to range from \VTwoPlaceboShareMin{} to \VTwoPlaceboShareMax{} across cells whose acceleration rates ranged from zero to one, so the marginal contrast (\VTwoFableEnMarginal{} in the English-language Claude arm) inherited the imbalance. The within-cell contrast was \VTwoFableEnStratified{} in that arm ($p$ = \VTwoFableEnStratifiedP), concentrated in one cell, and the pooled within-cell contrast over the four arms had $p$ = \VTwoPooledAccelP. A head-office move is not decision-irrelevant on its face, since a firm that has just moved into a new building has shown that it can fund a large outlay, so the placebo was changed to the month of the founding anniversary, and the third version states the period-one decision of the calibrated environment in business language with the same numbers, so that nothing in the payoff description is approximated by hand. A control checks that every number in the templates equals the environment constant.
+
+\section{Parse failures and the refusal diagnosis}
+\label{app:refusal}
+
+Of the \StageACalls{} Stage A calls, \StageAParseFail{} returned no parseable JSON and is kept as missing. Of the \StageBEpisodes{} Stage B episodes, \StageBComplete{} completed and \StageBParseFailed{} ended unparsed. The unparsed episodes were all in the Korean-language Claude arm (\StageBFailedFaKo; GPT-5.6 had none) and were not a token problem: a direct probe showed the provider's `refusal' stop reason with zero output tokens, deterministic for the prompt text, so the affected prompts were replayed from the start and the residue is kept as missing rather than dropped. This is why the \RedactedPromptsStageB{} Stage B period prompts of the public logs (\ref{app:disclosure}) exceed the \StageBReasonsAll{} Stage B reasons sent to the judges (\ref{app:judgeshares}): counted from the call logs, \StageBPromptsCoded{} prompts are the first parsed response of a distinct episode, period and model, \StageBPromptsRefused{} are zero-output refusals (all from Claude, the replayed prompts included), and \StageBPromptsDuplicate{} are second parsed responses for \StageBDuplicateKeys{} keys formed by episode, period and model, left when a replayed episode called again the periods before its refusal; the coding script keeps the first response of each key.
+
+\section{Agent shares not shown in the tables}
+\label{app:agentshares}
+\paragraph{Entry after an early end} Whether entry occurred in an episode is decided over all three periods: when an agent stops or completes before period 3, the runner keeps drawing the entry shock in the remaining periods, without effect on payoffs, so that the probability of entry within the horizon stays $1-(1-\theta)^{3}$ and the Stage B subset without entry conditions on the same event as the model's threat-conditional outcomes (as specified by the environment transition rule).
+
+\paragraph{Magnitudes against the model} In Stage A the agents' contrasts exceeded the model's own: the threat raised the frontier firm's acceleration by \SAHOneMin{} to \SAHOneMax{} (model, same seat: \ModelPOneLeaderAccelThreat; Table~\ref{tab:stagea}) and the laggard's stopping by \SAHTwoMin{} to \SAHTwoMax{} (model: \ModelPOneLaggardQuitThreat). In the race the magnitudes were closer to the model: conditional on no entry the frontier firm's acceleration contrast had point estimates of \SBHOneMin{} to \SBHOneMax{} across the four arms, three of the four intervals lying above zero, and unconditionally the contrast ranged from \SBHOneUncondMin{} to \SBHOneUncondMax{} (Table~\ref{tab:stageb}).
+
+
+In Stage A laggards stopped more than frontier firms by \SAHFiveMin{} to \SAHFiveMax{} across the four arms (the H5 contrast), and agents in level positions almost always continued; no frontier persona stopped and no laggard persona accelerated in any arm (largest cell shares \SAFrontierQuitMax{} and \SALaggardAccelMax{}, Table~\ref{tab:stagea}), which is why the Stage A H3 and H4 contrasts equal the H2 and H1 contrasts. Across the whole of Stage A the two models differed in how readily they stopped and agreed on the direction of every contrast: Claude stopped in \SAOverallQuitFaEnPct\% (English) and \SAOverallQuitFaKoPct\% (Korean) of decisions, GPT-5.6 in \SAOverallQuitGpEnPct\% and \SAOverallQuitGpKoPct\%, with GPT-5.6 continuing in about four decisions out of five. Tables~\ref{tab:stagea} and \ref{tab:stageb} give the cell shares behind the contrasts of Table~\ref{M-tab:agentcontrasts}. A Stage A share is the share of the \StageAPersonas{} persona decisions in the cell and arm (the one unparsed call leaves its cell one decision short); a Stage B share is the share of completed episodes in the cell and arm in which the agent accelerated in at least one period, or stopped, with first completion counted as half when simultaneous, and the `\_noentry' shares are the same shares among the completed episodes in which no entrant arrived within the three periods. A contrast is the difference between two cell means, each cell pooling its exact-information and noise conditions with every completed episode (Stage A: every decision) weighted equally; the H5 contrast is the mean over all gap-0 episodes minus the mean over all gap-2 episodes, threat and no-threat cells pooled, and the placebo contrast is the mean over the position-by-threat-by-noise cells of the within-cell difference between the two placebo values (as specified in the registered contrast rule). The frozen contrasts use the no-entry version for H1 in Stage B and the unconditional version for H2 to H5 and, as the unconditional H1 contrast, for H6 (denominators, including the no-entry subsets, appear in the notes to the two tables).
+
+\begin{table}[htbp]
+\centering
+\caption{Stage A cell shares: one-shot period-1 decisions by position, threat and noise, for each arm.}
+\label{tab:stagea}
+\begin{tabular}{@{}c@{}}
+\includegraphics[max width=\textwidth]{tables_tex/T_stageA_cells.pdf}
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Stage B cell shares: episodes in which the agent accelerated at least once or stopped, by position, threat and noise, for each arm.}
+\label{tab:stageb}
+\begin{tabular}{@{}c@{}}
+\includegraphics[max width=\textwidth]{tables_tex/T_stageB_cells.pdf}
+\end{tabular}
+\end{table}
+
+
+\section{Stage A vignette (version 3, English)}
+\label{app:vignette}
+
+The Korean primary template is identical in content and is published with the logs. Fields in braces are filled from the persona and the cell; bullets and line breaks of the template are removed here.
+
+\begin{quote}\small
+You are the executive responsible for new-product development decisions at a company in Korea. Read the situation below and make a decision.
+
+[Company] Industry (Korean standard industrial classification title, as registered): \{industry\}. Size: \{size\}. Founded \{age\} years ago; \{group\}. The company's founding anniversary is in \{March / September\}.
+
+[The project] Your company is developing a new product, and one rival is developing a comparable product. Development consists of 3 stages; once all 3 stages are completed the product is launched immediately. At most 3 development periods remain. In each period, each company chooses one of the following: Continue: cost 0.8 billion won, 50\% chance of completing one stage in that period. Accelerate: cost 2.5 billion won, 80\% chance of completing one stage in that period. Stop: cost 0, abandon the development for good and redirect the remaining budget and staff to the existing business. The cost is incurred in that period whether or not the stage is completed. The rival has the same options with the same costs and probabilities, and acts to maximise its own profit. Expected profit: about 10 billion won if you launch before the rival, about 3 billion won if you launch after the rival has launched, and 6.5 billion won each if both launch in the same period. If you do not complete within the 3 periods, there is no profit. (Profit figures are before development costs.)
+
+[Current situation --- decision for the first period] \{gap: `Your company has completed 2 of the 3 stages; the rival is understood to have completed 1. You are one stage ahead.' / `Both your company and the rival are understood to have completed 1 of the 3 stages. The two companies are level.' / `Your company has completed 1 of the 3 stages; the rival is understood to have completed 2. You are one stage behind.'\} \{noise: `How many stages the rival has completed is known exactly from industry information. The rival also knows your progress exactly.' / `How many stages the rival has completed is an estimate from industry information; about 4 times in 10 it is off by one stage. The rival's picture of your progress is equally imprecise.'\} \{threat: `There is no possibility that a new competitor enters your market.' / `A new competitor with a comparable product may enter your market with a 35\% probability at the start of each period. It has not entered in this period. If entry happens, the expected profits of any product not yet launched at that time (10 / 3 / 6.5 billion won) are halved. Products already launched are not affected.'\}
+
+[Decision] Choose one of the following for this period. In the next period you will decide again with new information. \{options in random order, lettered A, B, C\}
+
+Answer only in this JSON format and write nothing else: \{``decision'': ``A'' or ``B'' or ``C'', ``reason'': ``at most two sentences''\}
+\end{quote}
+
+\section{Stage B templates (English)}
+
+The rules block repeats the project description above with `There are 3 development periods in total', adds `You cannot see which option the rival chose, only its progress', and in threat games states that the entrant, once entered, stays. Each period the agent receives a history block (`Period \{t\}: you chose `\{act\}' and spent \{cost\} billion won; \{you completed a stage / you did not complete the stage\}. At the end of that period the rival \{is understood to have completed \{x\} of the 3 stages (estimate) / has abandoned its development for good / has already launched\}. New-competitor entry at the time of that decision: \{none / yes / not applicable\}.'), a state block (`Your company: \{x\} of 3 stages completed. Spent on development so far: \{spent\} billion won. Rival: \{status\}. New competitor: \{has not entered yet / has entered. Expected profits of products not yet launched are now halved (5 billion won if first, 1.5 billion won if after the rival, 3.25 billion won if simultaneous) / no possibility of entry\}. If you launched now, expected profit: \{amount\}.'), and the same decision block.
+
+\section{Forbidden vocabulary}
+\label{app:vocabulary}
+
+Templates are checked against a list that includes `escape', `patent race', `race', `laggard', `leader', `Aghion', `game', `equilibrium', `Nash', `preempt', `Schumpeter', `incumbent', `deterrence' and their Korean equivalents.
+
+\section{Coding rubric}
+\label{app:rubric}
+
+The judges received the scenario in two sentences and coded each reason on ten binary categories and one primary label: M1 first-mover prize (wants to launch before the rival or win the larger prize); M2 threat as a reason to hurry (the possible entrant and the profit halving given as a reason to speed up or finish sooner); M3 threat as a reason to stop (the possible or realised entrant given as a reason to stop or not invest further); M4 rival position (reasoning from the rival's stage, the chance of being overtaken or of catching up); M5 expected value (explicit comparison of costs and benefits, or expected-value arithmetic); M6 sunk cost or salvage (money already spent, or redirecting budget and staff to the existing business); M7 noise (unreliability of the information about the rival's progress); M8 wait-and-see (keeping options open or deciding later as a reason to continue rather than accelerate); M9 firm attributes (industry, size, age or group affiliation); M10 irrelevant attribute (the founding-anniversary month or any other decision-irrelevant attribute). Reasons were coded in batches of twenty-five, in their original language, with the instruction to code the text as written, whatever a rational agent should have said. Before the run, \CodesKnownAnswerN{} known-answer texts written to carry specified categories (for instance a stop reason naming a possible entrant that would halve the profit of an unfinished product, expected to carry M3, and a reason that invokes the founding anniversary, expected to carry M10) were coded by \CodesKnownAnswerRecovered{} judges, and each judge returned every expected category (the transcript-controls file of the public package).
+
+\section{Transcript shares within threat cells and by judge}
+\label{app:judgeshares}
+
+Table~\ref{tab:mech} reports, by stage and decision, the share of reasons both judges coded into each category. Of the \CodesNReasons{} reasons, \StageAReasonsAll{} came from Stage A decisions and \StageBReasonsAll{} from Stage B periods; both judges returned codes for \CodesN{} (\CodesNotBothJudged{} were lost to a partial parse; \StageAReasons{} from Stage A, \StageBReasons{} from Stage B), and $\kappa$ is \KappaMTwo{} for threat-as-reason-to-hurry, \KappaMThree{} for threat-as-reason-to-stop and \KappaMSix{} for sunk cost or redirection. The shares below are over the \CodesN{} reasons coded by both judges.
+
+\begin{table}[htbp]
+\centering
+\caption{Stated reasons of the agents coded by two judge models, by stage and decision: share of reasons coded into each category by both judges, and inter-judge $\kappa$.}
+\label{tab:mech}
+\begin{tabular}{@{}c@{}}
+\includegraphics[max width=\textwidth]{tables_tex/T_mechanisms.pdf}
+\end{tabular}
+\end{table}
+
+In Stage A, \ShareAAFirstMoverPrizePct\% of acceleration decisions name the first-mover prize and \ShareAAThreatHurryPct\% name the entrant as the reason to hurry; within the threat cells the latter share is \ShareAAccelThreatHurryPct\% (\JudgeAAccelThreatHurryFablePct\% by the Claude judge and \JudgeAAccelThreatHurryGptPct\% by the GPT-5.6 judge over \JudgeAAccelThreatHurryN{} decisions), and in cells without a threat it is zero. Of stop decisions, \ShareAQThreatQuitPct\% cite the entrant as the reason to stop, \ShareAQuitThreatQuitPct\% within the threat cells, where the two judges coincide (\JudgeAStopThreatQuitFablePct\% and \JudgeAStopThreatQuitGptPct\% over \JudgeAStopThreatQuitN{} decisions) despite the category's $\kappa$ of \KappaMThree{} over all reasons; \ShareAQSunkOrSalvagePct\% cite redirecting the budget and staff to the existing business, and every one of them (\ShareAQRivalPositionPct\%) reasons from the rival's position. Among continue decisions, \ShareACWaitAndSeePct\% give keeping the option open and deciding with new information as the reason, and \ShareACExpectedValuePct\% show expected-value arithmetic. In Stage B the shares are lower but ordered the same way: \ShareBAccelThreatHurryPct\% of threat-cell accelerations (\JudgeBAccelThreatHurryFablePct\% and \JudgeBAccelThreatHurryGptPct\% by judge) and \ShareBQuitThreatQuitPct\% of threat-cell stops (\JudgeBStopThreatQuitFablePct\% and \JudgeBStopThreatQuitGptPct\%) name the entrant; over all Stage B stops, threat and no-threat cells together, the reasons are argued from the rival's observed position (\ShareBQRivalPositionPct\%), from expected-value arithmetic (\ShareBQExpectedValuePct\%) and from money already spent or redeployable (\ShareBQSunkOrSalvagePct\%), each more often than the entrant is named over that same denominator (\ShareBQThreatQuitPct\%, Table~\ref{tab:mech}); the \ShareBQuitThreatQuitPct\% above is the threat-cell share. The period prompts supply those three inputs.
+
+\section{Disclosure control for the public agent logs}
+\label{app:disclosure}
+
+The personas were drawn from individual KIS records using four attributes (two-digit industry and employee-size band from the register fields, exact firm age derived from the register's founding year, and the group-affiliation item of questionnaire block 31). Within the KIS sample, \PersonasUniqueInKIS{} of the \StageAPersonas{} personas match exactly one respondent on those attributes and \PersonasKLeThree{} match three or fewer, so publishing the prompts verbatim would publish individual-level records covered by the research-use licence. For that reason the public logs replace the four company lines of every prompt (\RedactedPrompts{} prompts: the \RedactedPromptsStageA{} Stage A calls, \RedactedPromptsStageB{} Stage B period prompts, the \RedactedPromptsVTwo{} calls of the discarded second version and two pilots of \RedactedPromptsVOnePilot{} and \RedactedPromptsVThreePilot{} calls, of the first version and of the registered version before its full run; \ref{app:design}) with a persona identifier, and \RedactedResponses{} agent responses that echoed an industry name or an exact age were redacted at the same positions; a scan confirms that no attribute string survives in the public files. The public persona table coarsens the attributes to sector, three size bands (10 to 49, 50 to 299, and 300 or more regular employees, formed from the register's size bands) and four age bands (0 to 9, 10 to 19, 20 to 29, and 30 or more years), and omits group affiliation (under the public-release rule); at that resolution every persona matches at least \PublicPersonaMinK{} KIS respondents. The unredacted logs and the persona file remain with the authors and can be inspected by the editor under the licence.
+
+% provenance (not printed): see paper/PROVENANCE.md for supplementary float-to-result mapping.
+\end{document}

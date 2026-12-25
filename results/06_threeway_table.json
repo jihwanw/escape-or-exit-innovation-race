@@ -1,0 +1,223 @@
+{
+ "rows": [
+  {
+   "hypothesis": "H1",
+   "theory_sign": "+",
+   "agent_stage_a": "+",
+   "agent_stage_b": "+",
+   "kis_estimate": 0.01439914849655101,
+   "kis_ci95_wild": [
+    0.0019474205797081721,
+    0.02664636964577853
+   ],
+   "kis_ci90_wild": [
+    0.0040436903548916,
+    0.025082604072355387
+   ],
+   "kis_p_one_sided_wild": 0.016016016016016016,
+   "kis_holm_wild": 0.06406406406406406,
+   "kis_decision": "directional",
+   "n": 16594,
+   "clusters": 114,
+   "robustness_signs": {
+    "raw_threat_0_5": "+ (p<.05)",
+    "fe_industry_x_wave": "+ (p<.05)",
+    "weighted": "+ (p<.05)",
+    "excl_2023S": "+ (p<.05)",
+    "manufacturing_only": "+ (p<.05)",
+    "services_only": "-",
+    "exit_strict": "+ (p<.05)",
+    "exit_full": "+ (p<.05)"
+   }
+  },
+  {
+   "hypothesis": "H2",
+   "theory_sign": "+",
+   "agent_stage_a": "+",
+   "agent_stage_b": "+",
+   "kis_estimate": 0.005663548102984171,
+   "kis_ci95_wild": [
+    -0.009534856674294302,
+    0.020442032896648574
+   ],
+   "kis_ci90_wild": [
+    -0.006706805503208712,
+    0.017482193724058393
+   ],
+   "kis_p_one_sided_wild": 0.2092092092092092,
+   "kis_holm_wild": 0.4184184184184184,
+   "kis_decision": "directional",
+   "n": 7987,
+   "clusters": 112,
+   "robustness_signs": {
+    "raw_threat_0_5": "-",
+    "fe_industry_x_wave": "+",
+    "weighted": "+",
+    "excl_2023S": "+",
+    "manufacturing_only": "-",
+    "services_only": "+",
+    "exit_strict": "+",
+    "exit_full": "+"
+   }
+  },
+  {
+   "hypothesis": "H3",
+   "theory_sign": "+",
+   "agent_stage_a": "+",
+   "agent_stage_b": "+",
+   "kis_estimate": -0.0033464099658972405,
+   "kis_ci95_wild": [
+    -0.020583531992992087,
+    0.012809051697044589
+   ],
+   "kis_ci90_wild": [
+    -0.017864313039099883,
+    0.010473215075947282
+   ],
+   "kis_p_one_sided_wild": 0.6746746746746747,
+   "kis_holm_wild": 0.6746746746746747,
+   "kis_decision": "not supported",
+   "n": 7987,
+   "clusters": 112,
+   "robustness_signs": {
+    "raw_threat_0_5": "-",
+    "fe_industry_x_wave": "-",
+    "weighted": "-",
+    "excl_2023S": "-",
+    "manufacturing_only": "-",
+    "services_only": "+",
+    "exit_strict": "-",
+    "exit_full": "-"
+   }
+  },
+  {
+   "hypothesis": "H4",
+   "theory_sign": "+",
+   "agent_stage_a": "+",
+   "agent_stage_b": "+",
+   "kis_estimate": 0.010107473640022596,
+   "kis_ci95_wild": [
+    -0.0023580689744450677,
+    0.02297716346454377
+   ],
+   "kis_ci90_wild": [
+    -0.00017299283508711433,
+    0.02103155205882954
+   ],
+   "kis_p_one_sided_wild": 0.056056056056056056,
+   "kis_holm_wild": 0.16816816816816815,
+   "kis_decision": "directional",
+   "n": 16594,
+   "clusters": 114,
+   "robustness_signs": {
+    "raw_threat_0_5": "+ (p<.05)",
+    "fe_industry_x_wave": "+",
+    "weighted": "+",
+    "excl_2023S": "+ (p<.05)",
+    "manufacturing_only": "+ (p<.05)",
+    "services_only": "-",
+    "exit_strict": "+",
+    "exit_full": "+"
+   }
+  },
+  {
+   "hypothesis": "H5",
+   "theory_sign": "+",
+   "agent_stage_a": "+",
+   "agent_stage_b": "+",
+   "kis_estimate": 0.027948912330530623,
+   "kis_ci95_wild": [
+    0.004944784654026195,
+    0.049664726240082516
+   ],
+   "kis_ci90_wild": [
+    0.007688798368248907,
+    0.04578962517979104
+   ],
+   "kis_p_one_sided_wild": 0.007007007007007007,
+   "kis_holm_wild": 0.035035035035035036,
+   "kis_decision": "supported",
+   "n": 7987,
+   "clusters": 112,
+   "robustness_signs": {
+    "raw_threat_0_5": "+ (p<.05)",
+    "fe_industry_x_wave": "+",
+    "weighted": "+",
+    "excl_2023S": "+ (p<.05)",
+    "manufacturing_only": "+",
+    "services_only": "+ (p<.05)",
+    "exit_strict": "-",
+    "exit_full": "+"
+   }
+  },
+  {
+   "hypothesis": "H6",
+   "theory_sign": "not +",
+   "agent_stage_a": null,
+   "agent_stage_b": "0",
+   "kis_estimate": -0.04182045334351813,
+   "kis_ci95_wild": [
+    -0.10723052955556076,
+    0.02148512316521308
+   ],
+   "kis_ci90_wild": [
+    -0.09525298093202891,
+    0.014592584066933104
+   ],
+   "kis_p_one_sided_wild": 0.8858858858858859,
+   "kis_holm_wild": null,
+   "kis_decision": "inconclusive",
+   "n": 16594,
+   "clusters": 114,
+   "robustness_signs": {
+    "raw_threat_0_5": "-",
+    "fe_industry_x_wave": "+",
+    "weighted": "+",
+    "excl_2023S": "-",
+    "manufacturing_only": "-",
+    "services_only": "-",
+    "exit_strict": "-",
+    "exit_full": "-"
+   }
+  }
+ ],
+ "extra": {
+  "H2_objective": {
+   "estimate": 0.11192854793572543,
+   "ci95_wild": [
+    -0.029933307370089896,
+    0.26006135055240853
+   ],
+   "p_one_sided_wild": 0.07207207207207207,
+   "note": "entry_rate_z x g0; slopes for g0/g1/g2 are x_g0 +0.112, x_g1 +0.120, x_g2 +0.107; with industry x wave FE the slope is +0.0034 — a between-industry level association, not laggard-specific"
+  },
+  "placebo": {
+   "placebo_demand_resid": {
+    "quit_x_g0": {
+     "estimate": 0.0022503672033056003,
+     "p_two_sided_wild": 0.6446446446446447
+    },
+    "preempt_x_g2": {
+     "estimate": -0.01492921729194683,
+     "p_two_sided_wild": 0.06406406406406406
+    }
+   },
+   "placebo_price_resid": {
+    "quit_x_g0": {
+     "estimate": -0.0017035444497257204,
+     "p_two_sided_wild": 0.7387387387387387
+    },
+    "preempt_x_g2": {
+     "estimate": -0.005217701345422484,
+     "p_two_sided_wild": 0.45345345345345345
+    }
+   }
+  },
+  "H2_falsified_both_nonpositive": false
+ },
+ "sources": {
+  "predictions": "prereg/agent_predictions_v1.json",
+  "kis": "results/06_kis_main.json"
+ },
+ "built": "2026-12-24 15:19 KST"
+}

@@ -1,0 +1,32 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{p{5.2cm} r r r r r r}
+\toprule
+Observed R\&D-staff group & All firms & Innovation active (\%) & Completed, active firms (\%) & Ongoing, active firms (\%) & New to market, product innovators (\%) & Product innovators \\
+\midrule
+No dedicated R\&D staff & 10,429 & 22.4 & 91.2 & 15.9 & 2.5 & 1,405 \\
+Middle R\&D-staff group & 3,462 & 89.5 & 73.3 & 39.3 & 14.6 & 1,924 \\
+Above-median R\&D-staff share & 2,704 & 94.6 & 69.6 & 41.6 & 20.0 & 1,572 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize Panel (a) is descriptive. Completed and ongoing are the questionnaire's project-status items among innovation-active firms; new to market is the reported product-innovation item among product innovators. Mixed ordering across these items does not validate a one-dimensional project-stage interpretation of the R\&D-staff groups.}\par\vspace{8pt}\newsavebox{\tbB}\sbox{\tbB}{%
+\begin{tabular}{p{8.0cm} r l r}
+\toprule
+Exploratory comparison & Estimate (percentage points) & 95\% wild interval & Two-sided $p$ \\
+\midrule
+In-house R\&D only: threat slope & +1.03 & [+0.42, +1.64] & 0.002 \\
+Collaborative or contracted R\&D: threat slope & -0.26 & [-1.71, +1.23] & 0.717 \\
+Collaborative minus in-house slope & -1.29 & [-2.84, +0.12] & 0.105 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tbB}
+\par\vspace{3pt}\parbox{\wd\tbB}{\footnotesize Panel (b) is post-registration and exploratory. It compares 5,518 innovation-active firms reporting in-house R\&D only with 1,530 reporting collaborative or contracted-out R\&D (N = 7,048); the linear probability model includes the registered controls, R\&D-staff-group indicators, industry and wave fixed effects, and industry-by-wave wild-bootstrap inference. The collaboration item records whether a firm undertook that activity, not whether the abandoned project was collaborative.}
+\end{document}

@@ -1,0 +1,44 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{l l p{5.2cm} p{4.2cm} l p{3.6cm}}
+\toprule
+Construct & Variable (2024/2025 files) & Questionnaire wording (English translation) & English label & Block & Role \\
+\midrule
+IA3 & Q11\_3 & Innovation activity abandoned or suspended & innovation activity abandoned or suspended & Block 11 & Outcome: abandoned/suspended innovation activity (quit); routing: all firms answer (questionnaire filter) \\
+PROT8 & Q2\_8 & Pre-empting the market ahead of competitors & lead-time advantage: entering the market ahead of competitors & Block 2 & Outcome: lead-time protection (pre-emption); routing: all firms answer (questionnaire filter) \\
+ME4 & Q1K2\_4 & Entry of new competitors threatens your firm's market position & entry of new competitors threatens market position & Block 1-2 & Treatment: perceived entry threat (within-wave residual on ME1 to ME3 and ME5 to ME8) \\
+RDSTAFF & Q33K2\_1\_3 & Share of dedicated R\&D staff among regular employees (\%) & share of dedicated R\&D staff among regular employees (\%) & Block 33 & Gap proxy: dedicated R\&D staff share in the last reference year of the wave (2021, 2022, 2023, 2024 for the four waves in order) \\
+RDEXP & Q12K1\_1 & Expenditure on R\&D activities & R\&D expenditure in the reference year (million KRW) & Block 12 & Exploratory gap proxy: R\&D intensity (numerator; asked of innovation-active firms only) \\
+SALES & Q32\_3\_1 & Sales in 2023 & sales in the reference year (million KRW) & Block 32 & Exploratory gap proxy: R\&D intensity (denominator) \\
+ME1 & Q1K2\_1 & Products (goods or services) quickly become outdated & products become outdated quickly & Block 1-2 & Index component; residualisation regressor (not a separate control) \\
+ME2 & Q1K2\_2 & Future technological developments are hard to predict & future technological developments hard to predict & Block 1-2 & Index component; residualisation regressor (not a separate control) \\
+ME3 & Q1K2\_3 & Competitors' products easily substitute for your firm's products & competitor products easily substitute ours & Block 1-2 & Index component; residualisation regressor (not a separate control) \\
+ME5 & Q1K2\_5 & Competitors' actions are hard to predict & competitors' actions hard to predict & Block 1-2 & Index component; residualisation regressor; exploratory treatment (own residual on the other seven, same recipe as ME4) \\
+ME6 & Q1K2\_6 & Changes in demand are hard to predict & changes in demand hard to predict & Block 1-2 & Index component; residualisation regressor; placebo (residual on the index, standardised) \\
+ME7 & Q1K2\_7 & Competition from foreign competitors is intense & strong competition from abroad & Block 1-2 & Index component; residualisation regressor (not a separate control) \\
+ME8 & Q1K2\_8 & Price increases lead to a loss of customers & price increases lead to loss of customers & Block 1-2 & Index component; residualisation regressor; placebo (residual on the index, standardised) \\
+IA1 & Q11\_1 & Innovation activity completed within the past three years (2021 to 2023) (product or business-process innovation activity) & innovation activity completed within the period & Block 11 & Sample filter; portfolio breadth \\
+IA2 & Q11\_2 & Innovation activity still ongoing at the end of 2023 & innovation activity ongoing at year-end & Block 11 & Portfolio breadth \\
+IA4 & Q11\_4 & R\&D activity carried out entirely in-house by your firm & in-house R\&D & Block 11 & Portfolio breadth \\
+IA5 & Q11\_5 & R\&D activity carried out collaboratively with other firms or institutions under contract & collaborative R\&D & Block 11 & Portfolio breadth \\
+IA6 & Q11\_6 & R\&D activity contracted out in full to other firms or institutions & contracted-out R\&D & Block 11 & Portfolio breadth \\
+EMP & Q33K1\_3 & Number of regular employees in 2023 & regular employees in the reference year & Block 33 & Control: regular employees (log) \\
+FOUNDYEAR & OPBIZ\_DE\_3 (+ a Korean-named column in the 2024 file; item map) & Year of establishment & founding year & register & Control: firm age (reference year minus founding year) \\
+FORM & Q31K1 & Firm type (1. independent firm / 2. affiliate of a domestic business group / 3. affiliate of a foreign business group) & firm type: independent / domestic-group affiliate / foreign-group affiliate & Block 31 & Control: group affiliation; indicators for code 2 (domestic group) and code 3 (foreign group), code 1 (independent firm) the reference \\
+LISTED & Q31K4 & Listing status (1. listed on the Korea Exchange main board (KOSPI) / 2. listed on KOSDAQ / 3. listed on KONEX / 4. not applicable) & stock-market listing: KOSPI / KOSDAQ / KONEX / not listed & Block 31 & Control: listing; 1 for codes 1 to 3 (KOSPI, KOSDAQ, KONEX), 0 for `not applicable', missing stays missing \\
+WEIGHT & WT1 & Survey weight & survey weight & register & Robustness: sampling weights \\
+MF1 & Q6\_1 & (New-to-market product innovation) Launched, ahead of competitors, a new or significantly improved product that did not exist before & new-to-market product innovation (ahead of competitors) & Block 6 & Exploratory outcome: new-to-market product \\
+PI1 & Q5\_1 & (Goods innovation) A good that is new or significantly improved compared with your firm's existing goods & product (goods) innovation introduced & Block 5 & Filter for MF1 \\
+PI2 & Q5\_2 & (Service innovation) A service that is new or significantly improved compared with your firm's existing services & service innovation introduced & Block 5 & Filter for MF1 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize English translation of the wording printed in the 2024 manufacturing questionnaire (the verbatim Korean wording of every item is recorded in the audited item maps in the reproduction package); the other three questionnaires differ only in the reference years. Variable names as in the 2024 and 2025 STEPI provision files (Q-style); the 2022 and 2023 files use question-number names with a Korean prefix meaning `question', listed in the item maps. FOUNDYEAR and WEIGHT are register fields of the provision files with no questionnaire item (block `register'); the codebook description is shown in place of questionnaire wording. `Index component; residualisation regressor' means that the item enters the eight-item mean, which is the response-propensity control of every model, and the within-wave regression that residualises the entry-threat item on the other seven items; none of the seven enters a model as a separate regressor. The protection-method items (block 2, PROT8) and the innovation-activity items (block 11, IA1 to IA6) are answered yes or no, printed as 1 = yes and 0 = no in all four questionnaires; the 2023 services file stores them as 1/2 and is recoded to the printed codes (Appendix B). The reproduction package contains the full per-wave item maps with printed codes and observed values.}
+\end{document}

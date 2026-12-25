@@ -1,0 +1,209 @@
+{
+ "built": "2026-12-24 18:57 KST",
+ "label": "Post-registration JTT scope checks; descriptive correspondence and exploratory collaboration heterogeneity",
+ "project_status_by_gap_group": {
+  "0": {
+   "n_all": 10429,
+   "innovation_active_rate": 0.22351136254674464,
+   "completed_rate_all": 0.20385463611084476,
+   "ongoing_rate_all": 0.03557388052545786,
+   "new_to_market_rate_product_innovators": 0.02491103202846975,
+   "n_product_innovators": 1405,
+   "n_innovation_active": 2331,
+   "completed_rate_innovation_active": 0.9120549120549121,
+   "ongoing_rate_innovation_active": 0.15915915915915915,
+   "abandonment_rate_innovation_active": 0.057486057486057486
+  },
+  "1": {
+   "n_all": 3462,
+   "innovation_active_rate": 0.8948584633160023,
+   "completed_rate_all": 0.6559792027729636,
+   "ongoing_rate_all": 0.35181975736568455,
+   "new_to_market_rate_product_innovators": 0.14553014553014554,
+   "n_product_innovators": 1924,
+   "n_innovation_active": 3098,
+   "completed_rate_innovation_active": 0.7330535829567463,
+   "ongoing_rate_innovation_active": 0.3931568754034861,
+   "abandonment_rate_innovation_active": 0.07940606843124597
+  },
+  "2": {
+   "n_all": 2704,
+   "innovation_active_rate": 0.9463757396449705,
+   "completed_rate_all": 0.658284023668639,
+   "ongoing_rate_all": 0.39386094674556216,
+   "new_to_market_rate_product_innovators": 0.19974554707379136,
+   "n_product_innovators": 1572,
+   "n_innovation_active": 2559,
+   "completed_rate_innovation_active": 0.6955842125830403,
+   "ongoing_rate_innovation_active": 0.41617819460726846,
+   "abandonment_rate_innovation_active": 0.07346619773348964
+  }
+ },
+ "collaboration_test": {
+  "sample_rule": "innovation-active firms with collaborative or contracted-out R&D (IA5 or IA6) versus in-house R&D only (IA4 and neither IA5 nor IA6)",
+  "n": 7048,
+  "n_collaborative": 1530,
+  "n_inhouse_only": 5518,
+  "n_clusters": 111,
+  "design_columns": [
+   "const",
+   "g0",
+   "g2",
+   "x",
+   "collaborative",
+   "x_collaborative",
+   "log_employees",
+   "log1p_firm_age",
+   "group_dom",
+   "group_for",
+   "listed",
+   "me_mean8",
+   "portfolio_breadth",
+   "ind_11",
+   "ind_13",
+   "ind_14",
+   "ind_15",
+   "ind_16",
+   "ind_17",
+   "ind_18",
+   "ind_19",
+   "ind_20",
+   "ind_21",
+   "ind_22",
+   "ind_23",
+   "ind_24",
+   "ind_25",
+   "ind_26",
+   "ind_27",
+   "ind_28",
+   "ind_29",
+   "ind_30",
+   "ind_31",
+   "ind_32",
+   "ind_33",
+   "ind_34",
+   "ind_45",
+   "ind_46",
+   "ind_47",
+   "ind_49",
+   "ind_50",
+   "ind_51",
+   "ind_52",
+   "ind_55",
+   "ind_56",
+   "ind_58",
+   "ind_59",
+   "ind_60",
+   "ind_61",
+   "ind_62",
+   "ind_63",
+   "ind_64",
+   "ind_65",
+   "ind_66",
+   "ind_68",
+   "ind_70",
+   "ind_71",
+   "ind_72",
+   "ind_73",
+   "ind_74",
+   "ind_75",
+   "ind_76",
+   "ind_85",
+   "ind_86",
+   "ind_87",
+   "ind_90",
+   "ind_91",
+   "ind_95",
+   "ind_96",
+   "w_2023S",
+   "w_2024M"
+  ],
+  "rank": 71,
+  "tests": {
+   "inhouse_only_slope": {
+    "estimate": 0.010275666096128459,
+    "se_cluster": 0.0031061171904006334,
+    "t": 3.308202964101004,
+    "p_two_sided_cluster_t": 0.001269437591833728,
+    "p_one_sided_cluster_t": 0.000634718795916864,
+    "p_two_sided_wild": 0.002002002002002002,
+    "p_one_sided_wild": 0.001001001001001001,
+    "ci95_cluster": [
+     0.004120070885957937,
+     0.016431261306298982
+    ],
+    "ci90_cluster": [
+     0.005123163771749187,
+     0.01542816842050773
+    ],
+    "ci95_wild": [
+     0.0041813392129715216,
+     0.016403096174268238
+    ],
+    "ci90_wild": [
+     0.005215501909406043,
+     0.015480369514502884
+    ],
+    "n": 7048,
+    "n_clusters": 111,
+    "n_boot": 999
+   },
+   "collaborative_minus_inhouse": {
+    "estimate": -0.012861779026786755,
+    "se_cluster": 0.007657309157799203,
+    "t": -1.6796734677594467,
+    "p_two_sided_cluster_t": 0.09585900206837134,
+    "p_one_sided_cluster_t": 0.9520704989658143,
+    "p_two_sided_wild": 0.10510510510510511,
+    "p_one_sided_wild": 0.95995995995996,
+    "ci95_cluster": [
+     -0.028036768470267488,
+     0.0023132104166939775
+    ],
+    "ci90_cluster": [
+     -0.0255639086682515,
+     -0.0001596493853220117
+    ],
+    "ci95_wild": [
+     -0.02843607576300008,
+     0.0012167302237509284
+    ],
+    "ci90_wild": [
+     -0.02637463140999873,
+     -0.0009700837904961668
+    ],
+    "n": 7048,
+    "n_clusters": 111,
+    "n_boot": 999
+   },
+   "collaborative_slope": {
+    "estimate": -0.0025861129306582967,
+    "se_cluster": 0.007387847889539467,
+    "t": -0.35004956373289736,
+    "p_two_sided_cluster_t": 0.7269708604729926,
+    "p_one_sided_cluster_t": 0.6365145697635037,
+    "p_two_sided_wild": 0.7167167167167167,
+    "p_one_sided_wild": 0.6676676676676677,
+    "ci95_cluster": [
+     -0.017227093387822526,
+     0.012054867526505933
+    ],
+    "ci90_cluster": [
+     -0.014841253702762514,
+     0.00966902784144592
+    ],
+    "ci95_wild": [
+     -0.017079754854830737,
+     0.012342447791217603
+    ],
+    "ci90_wild": [
+     -0.015003847666276387,
+     0.0099006803011615
+    ],
+    "n": 7048,
+    "n_clusters": 111,
+    "n_boot": 999
+   }
+  }
+ }
+}

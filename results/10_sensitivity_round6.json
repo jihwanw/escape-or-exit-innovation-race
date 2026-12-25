@@ -1,0 +1,774 @@
+{
+ "built": "2026-12-24 15:16 KST",
+ "approved_by_author": "2026-11-20 (Kiro session, '\uc2b9\uc778\ud569\ub2c8\ub2e4')",
+ "registered_results_unchanged": "results/06_kis_main.json (tag results-v1) is not modified by this script",
+ "industry_clusters": {
+  "label": "SENSITIVITY (post-registration, approved 2026-11-20): inference clustered on the two-digit industry instead of industry x wave",
+  "n_boot": 999,
+  "tests": {
+   "H1": {
+    "estimate": 0.01439914849655101,
+    "se_cluster": 0.005058635384611582,
+    "t": 2.846449170927274,
+    "p_two_sided_cluster_t": 0.006167583714612345,
+    "p_one_sided_cluster_t": 0.0030837918573061725,
+    "p_two_sided_wild": 0.016016016016016016,
+    "p_one_sided_wild": 0.01001001001001001,
+    "ci95_cluster": [
+     0.0042654841122924236,
+     0.024532812880809593
+    ],
+    "ci90_cluster": [
+     0.005938467992660838,
+     0.02285982900044118
+    ],
+    "ci95_wild": [
+     0.00281680029938201,
+     0.024884491358483578
+    ],
+    "ci90_wild": [
+     0.004941575813618223,
+     0.02297389378944999
+    ],
+    "n": 16594,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   },
+   "H2": {
+    "estimate": 0.005663548102984171,
+    "se_cluster": 0.00692687488142716,
+    "t": 0.817619518171129,
+    "p_two_sided_cluster_t": 0.4170397110812639,
+    "p_one_sided_cluster_t": 0.20851985554063196,
+    "p_two_sided_wild": 0.46846846846846846,
+    "p_one_sided_wild": 0.23623623623623624,
+    "ci95_cluster": [
+     -0.00821264971385524,
+     0.019539745919823583
+    ],
+    "ci90_cluster": [
+     -0.005921804626816749,
+     0.01724890083278509
+    ],
+    "ci95_wild": [
+     -0.011139766451804617,
+     0.0218521565919405
+    ],
+    "ci90_wild": [
+     -0.0083217406575171,
+     0.01949318910739531
+    ],
+    "n": 7987,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   },
+   "H2_objective": {
+    "estimate": 0.11192854793572543,
+    "se_cluster": 0.0667801007727907,
+    "t": 1.6760763556878353,
+    "p_two_sided_cluster_t": 0.09929831768677722,
+    "p_one_sided_cluster_t": 0.04964915884338861,
+    "p_two_sided_wild": 0.22822822822822822,
+    "p_one_sided_wild": 0.1041041041041041,
+    "ci95_cluster": [
+     -0.021848069141093135,
+     0.245705165012544
+    ],
+    "ci90_cluster": [
+     0.0002373399915984037,
+     0.22361975587985244
+    ],
+    "ci95_wild": [
+     -0.06331849244502111,
+     0.2895985611032422
+    ],
+    "ci90_wild": [
+     -0.03158351620216154,
+     0.2573385414137863
+    ],
+    "n": 7987,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   },
+   "H3": {
+    "estimate": -0.0033464099658972405,
+    "se_cluster": 0.007945667226513211,
+    "t": -0.4211616055012843,
+    "p_two_sided_cluster_t": 0.675249196194342,
+    "p_one_sided_cluster_t": 0.662375401902829,
+    "p_two_sided_wild": 0.6996996996996997,
+    "p_one_sided_wild": 0.6396396396396397,
+    "ci95_cluster": [
+     -0.019263494092463543,
+     0.01257067416066906
+    ],
+    "ci90_cluster": [
+     -0.01663571561505725,
+     0.009942895683262768
+    ],
+    "ci95_wild": [
+     -0.02107383889249287,
+     0.01323380610872891
+    ],
+    "ci90_wild": [
+     -0.01819858071750683,
+     0.01064826520121204
+    ],
+    "n": 7987,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   },
+   "H4": {
+    "estimate": 0.010107473640022596,
+    "se_cluster": 0.00496896900581654,
+    "t": 2.0341188741952427,
+    "p_two_sided_cluster_t": 0.04668660006392775,
+    "p_one_sided_cluster_t": 0.023343300031963873,
+    "p_two_sided_wild": 0.056056056056056056,
+    "p_one_sided_wild": 0.02902902902902903,
+    "ci95_cluster": [
+     0.00015343259687787547,
+     0.020061514683167317
+    ],
+    "ci90_cluster": [
+     0.0017967621545031554,
+     0.01841818512554204
+    ],
+    "ci95_wild": [
+     -0.00023089937162361525,
+     0.020225705954836783
+    ],
+    "ci90_wild": [
+     0.0015377629656988922,
+     0.018430762087266704
+    ],
+    "n": 16594,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   },
+   "H5": {
+    "estimate": 0.027948912330530623,
+    "se_cluster": 0.010070237287437287,
+    "t": 2.775397593202411,
+    "p_two_sided_cluster_t": 0.0074810599567671715,
+    "p_one_sided_cluster_t": 0.0037405299783835858,
+    "p_two_sided_wild": 0.011011011011011011,
+    "p_one_sided_wild": 0.007007007007007007,
+    "ci95_cluster": [
+     0.007775802947876109,
+     0.04812202171318514
+    ],
+    "ci90_cluster": [
+     0.011106215870028458,
+     0.04479160879103279
+    ],
+    "ci95_wild": [
+     0.0057180620663833046,
+     0.048693781070032596
+    ],
+    "ci90_wild": [
+     0.010175733079098335,
+     0.04541244441240769
+    ],
+    "n": 7987,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   },
+   "H6": {
+    "estimate": -0.04182045334351813,
+    "se_cluster": 0.030625984504261974,
+    "t": -1.3655219259220324,
+    "p_two_sided_cluster_t": 0.17754919913159728,
+    "p_one_sided_cluster_t": 0.9112254004342013,
+    "p_two_sided_wild": 0.2042042042042042,
+    "p_one_sided_wild": 0.8968968968968969,
+    "ci95_cluster": [
+     -0.10317167255725967,
+     0.019530765870223413
+    ],
+    "ci90_cluster": [
+     -0.0930430954805433,
+     0.009402188793507044
+    ],
+    "ci95_wild": [
+     -0.11136019126400018,
+     0.030534491046653643
+    ],
+    "ci90_wild": [
+     -0.09839684493341089,
+     0.019362788388343356
+    ],
+    "n": 16594,
+    "n_clusters": 57,
+    "n_boot": 999,
+    "n_clusters_industry": 57
+   }
+  },
+  "holm_wild": {
+   "H1": 0.04004004004004004,
+   "H2": 0.4724724724724725,
+   "H3": 0.6396396396396397,
+   "H4": 0.0870870870870871,
+   "H5": 0.035035035035035036
+  },
+  "labels_under_registered_rule": {
+   "H1": "supported",
+   "H2": "directional",
+   "H3": "not supported",
+   "H4": "directional",
+   "H5": "supported",
+   "H6": "inconclusive"
+  },
+  "registered_labels_for_comparison": {
+   "H1": "directional",
+   "H2": "directional",
+   "H3": "not supported",
+   "H4": "directional",
+   "H5": "supported",
+   "H6": "inconclusive"
+  }
+ },
+ "preempt_innov_active": {
+  "label": "SENSITIVITY (post-registration, approved 2026-11-20): pre-emption model on innovation-active firms only",
+  "n_boot": 999,
+  "tests": {
+   "H1": {
+    "estimate": 0.013946212208870018,
+    "se_cluster": 0.006620039254567858,
+    "t": 2.1066660895170775,
+    "p_two_sided_cluster_t": 0.037399571442704234,
+    "p_one_sided_cluster_t": 0.018699785721352117,
+    "p_two_sided_wild": 0.05105105105105105,
+    "p_one_sided_wild": 0.021021021021021023,
+    "ci95_cluster": [
+     0.0008281624914874431,
+     0.027064261926252595
+    ],
+    "ci90_cluster": [
+     0.0029655712003347715,
+     0.024926853217405266
+    ],
+    "ci95_wild": [
+     0.00047133317948382276,
+     0.028131852565955108
+    ],
+    "ci90_wild": [
+     0.002503860174926346,
+     0.02530407896063988
+    ],
+    "n": 7987,
+    "n_clusters": 112,
+    "n_boot": 999
+   },
+   "H4": {
+    "estimate": 0.006805228385698089,
+    "se_cluster": 0.006819959439536022,
+    "t": 0.9978400085853099,
+    "p_two_sided_cluster_t": 0.3205272495021878,
+    "p_one_sided_cluster_t": 0.1602636247510939,
+    "p_two_sided_wild": 0.34734734734734735,
+    "p_one_sided_wild": 0.17717717717717718,
+    "ci95_cluster": [
+     -0.006708976524285663,
+     0.02031943329568184
+    ],
+    "ci90_cluster": [
+     -0.004507019686946427,
+     0.018117476458342604
+    ],
+    "ci95_wild": [
+     -0.007869634491882771,
+     0.020639670731665116
+    ],
+    "ci90_wild": [
+     -0.005190226907146306,
+     0.018375608955112033
+    ],
+    "n": 7987,
+    "n_clusters": 112,
+    "n_boot": 999
+   },
+   "H6": {
+    "estimate": -0.11671687584300566,
+    "se_cluster": 0.05375361601240045,
+    "t": -2.171330684359545,
+    "p_two_sided_cluster_t": 0.03203508445672909,
+    "p_one_sided_cluster_t": 0.9839824577716354,
+    "p_two_sided_wild": 0.13113113113113112,
+    "p_one_sided_wild": 0.9429429429429429,
+    "ci95_cluster": [
+     -0.22323325440574748,
+     -0.010200497280263843
+    ],
+    "ci90_cluster": [
+     -0.20587785172929615,
+     -0.027555899956715174
+    ],
+    "ci95_wild": [
+     -0.2680559553225978,
+     0.02330983008102
+    ],
+    "ci90_wild": [
+     -0.24518556307323755,
+     0.004144474765623671
+    ],
+    "n": 7987,
+    "n_clusters": 112,
+    "n_boot": 999
+   }
+  },
+  "n": 7987,
+  "n_clusters": 112,
+  "mean_y": 0.07124076624514837,
+  "slopes": {
+   "x_g0": {
+    "coef": 0.007140983823171929,
+    "se": 0.004678240676570677
+   },
+   "x_g1": {
+    "coef": 0.008464822069545725,
+    "se": 0.006951001234866784
+   },
+   "x_g2": {
+    "coef": 0.013946212208870018,
+    "se": 0.006620039254567858
+   },
+   "g0": {
+    "coef": 0.06164959142712301,
+    "se": 0.013761317588428924
+   },
+   "g2": {
+    "coef": 0.04232856402412179,
+    "se": 0.008310857863169806
+   }
+  },
+  "group_n": {
+   "g0": 2330,
+   "g1": 3098,
+   "g2": 2559
+  },
+  "H6_label": "inconclusive",
+  "note": "Labels are not registered decisions; H1/H4 one-sided wild p reported without Holm (two tests)."
+ },
+ "h5_stepwise": {
+  "label": "SENSITIVITY (post-registration, approved 2026-11-20): H5 intercept contrast a0 - a2 by covariate block",
+  "clusters": "industry x wave (cluster-robust SE); point estimates only",
+  "samples": {
+   "pooled": {
+    "n": 7987,
+    "group_n": {
+     "g0": 2330,
+     "g1": 3098,
+     "g2": 2559
+    },
+    "raw_rates": {
+     "g0": 0.05751072961373391,
+     "g1": 0.07940606843124597,
+     "g2": 0.07346619773348964,
+     "g0_minus_g2": -0.015955468119755734
+    },
+    "steps": [
+     {
+      "step": "raw: group dummies only (no slopes, no controls, no fixed effects)",
+      "a0_minus_a2": -0.01595546811975543,
+      "se_cluster": 0.01531700367586916,
+      "controls": [],
+      "industry_fe": false,
+      "wave_fe": false,
+      "treatment_slopes": false,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2"
+      ]
+     },
+     {
+      "step": "+ treatment slopes by group (a0 - a2 at a residual of zero)",
+      "a0_minus_a2": -0.016699860709972307,
+      "se_cluster": 0.01514944514110768,
+      "controls": [],
+      "industry_fe": false,
+      "wave_fe": false,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2"
+      ]
+     },
+     {
+      "step": "+ wave effects",
+      "a0_minus_a2": 0.012814816420158442,
+      "se_cluster": 0.009379898281359591,
+      "controls": [],
+      "industry_fe": false,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ industry effects",
+      "a0_minus_a2": 0.021419796442758876,
+      "se_cluster": 0.0108310234818423,
+      "controls": [],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ size, age",
+      "a0_minus_a2": 0.02325357297275339,
+      "se_cluster": 0.010320954355010046,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ affiliation, listing",
+      "a0_minus_a2": 0.022202154067211786,
+      "se_cluster": 0.010341876661519065,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ response-propensity index",
+      "a0_minus_a2": 0.02730850491267073,
+      "se_cluster": 0.010363421058333547,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ portfolio breadth (registered model)",
+      "a0_minus_a2": 0.027948912330530484,
+      "se_cluster": 0.010598439353619817,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8",
+       "portfolio_breadth"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8",
+       "portfolio_breadth",
+       "industry FE",
+       "wave FE"
+      ]
+     }
+    ]
+   },
+   "manufacturing": {
+    "n": 4717,
+    "group_n": {
+     "g0": 453,
+     "g1": 2278,
+     "g2": 1986
+    },
+    "raw_rates": {
+     "g0": 0.05077262693156733,
+     "g1": 0.09394205443371378,
+     "g2": 0.08761329305135952,
+     "g0_minus_g2": -0.03684066611979219
+    },
+    "steps": [
+     {
+      "step": "raw: group dummies only (no slopes, no controls, no fixed effects)",
+      "a0_minus_a2": -0.03684066611979242,
+      "se_cluster": 0.01770620861849061,
+      "controls": [],
+      "industry_fe": false,
+      "wave_fe": false,
+      "treatment_slopes": false,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2"
+      ]
+     },
+     {
+      "step": "+ treatment slopes by group (a0 - a2 at a residual of zero)",
+      "a0_minus_a2": -0.03748806330007735,
+      "se_cluster": 0.0173848654458612,
+      "controls": [],
+      "industry_fe": false,
+      "wave_fe": false,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2"
+      ]
+     },
+     {
+      "step": "+ wave effects",
+      "a0_minus_a2": -0.021815122178426623,
+      "se_cluster": 0.013814722914783181,
+      "controls": [],
+      "industry_fe": false,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ industry effects",
+      "a0_minus_a2": -0.004622140430309882,
+      "se_cluster": 0.013943622976643713,
+      "controls": [],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ size, age",
+      "a0_minus_a2": -0.0008625517402735725,
+      "se_cluster": 0.01376827007717778,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ affiliation, listing",
+      "a0_minus_a2": -0.0016806349358790716,
+      "se_cluster": 0.013789012202410507,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ response-propensity index",
+      "a0_minus_a2": 0.006851368486606934,
+      "se_cluster": 0.013946872843090352,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8",
+       "industry FE",
+       "wave FE"
+      ]
+     },
+     {
+      "step": "+ portfolio breadth (registered model)",
+      "a0_minus_a2": 0.011483300781455248,
+      "se_cluster": 0.01458157064707024,
+      "controls": [
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8",
+       "portfolio_breadth"
+      ],
+      "industry_fe": true,
+      "wave_fe": true,
+      "treatment_slopes": true,
+      "design_columns": [
+       "const",
+       "g0",
+       "g2",
+       "x_g0",
+       "x_g1",
+       "x_g2",
+       "log_employees",
+       "log1p_firm_age",
+       "group_dom",
+       "group_for",
+       "listed",
+       "me_mean8",
+       "portfolio_breadth",
+       "industry FE",
+       "wave FE"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "seconds": 48.4
+}

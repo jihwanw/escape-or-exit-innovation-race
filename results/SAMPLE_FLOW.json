@@ -1,0 +1,19 @@
+{
+  "raw_rows_by_wave": {
+    "2022M": 4000,
+    "2023S": 4000,
+    "2024M": 4595,
+    "2025S": 4000
+  },
+  "raw_rows_total": 16595,
+  "canonical_panel_rows": 16595,
+  "canonical_panel_unique_wave_firm": 16595,
+  "duplicate_wave_firm": 0,
+  "external_merge_rows": 16595,
+  "preempt_model_rows": 16594,
+  "preempt_listwise_deleted": 1,
+  "innovation_active_rows": 7988,
+  "quit_model_rows": 7987,
+  "quit_listwise_deleted_from_innovation_active": 1,
+  "reconciles": true
+}

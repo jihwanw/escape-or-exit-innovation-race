@@ -1,0 +1,85 @@
+{
+ "paper": "Entry Threat and Two Margins of Incumbent Innovation (JTT target)",
+ "built": "2026-11-11 (rev 2: law cards; patterns written for macro-stripped prose)",
+ "rule": "institutional_facts_primary_source.md — every institutional/statistical-agency statement in the manuscript must come from a row here; rows are written from the primary document saved under docs/sources/.",
+ "facts": [
+  {
+   "id": "KIS-APPROVAL",
+   "claim_en": "The Korean Innovation Survey (KIS) is an officially approved national statistic (approval no. 395001), conducted under Article 18 of the Statistics Act, with responses protected under Articles 33 and 34; it has been carried out since 1996 by the Science and Technology Policy Institute (STEPI), follows the OECD Oslo Manual, and the 2022–2025 waves were fielded by Gallup Korea.",
+   "quote_original": "본 조사는 통계청의 승인을 받은 공식 국가승인통계(승인번호: 395001호) 입니다. … 본 조사는「통계법」제18조에 의거하여 실시･관리되며, 조사표에 응답하신 모든 내용은 「통계법」제33조 및 제34조에 의거하여 비밀이 보장되며 … 국무총리 산하 국책연구기관인 '과학기술정책연구원(STEPI)'에서 주관하는 '한국기업혁신조사(KIS: Korean Innovation Survey)'는, … 1996년부터 실시되고 있습니다. 국제 혁신조사 가이드라인인 OECD '오슬로 매뉴얼(Oslo Manual)'에 기반한 조사로서 … 본 조사는 '한국갤럽조사연구소'에 위탁되어 실시됩니다.",
+   "source": {
+    "type": "official questionnaire",
+    "title": "2024년 한국기업혁신조사 : 제조업 부문 (조사표)",
+    "issuer": "과학기술정책연구원(STEPI) / 한국갤럽조사연구소",
+    "date": "2024년 7월",
+    "file": "docs/sources/KIS_2024_manufacturing_questionnaire_pdftotext.txt (lines 1-19); same statements on p.1 of the 2022(제조업), 2023(서비스업), 2025(서비스업) questionnaires (item_maps/questionnaire_text_<wave>.txt)",
+    "accessed": "2026-11-09",
+    "source_type": "primary",
+    "url": "none — the questionnaire is distributed by STEPI with the KIS microdata package on request and no public URL for the document was retrieved (web search 2026-11-11 found none); the primary document is the PDF itself: /Users/jihwanw/PhD/MOT/Innovation_Survey/data/00_00_한국기업혁신조사 마이크로데이터 및 설문지/혁신조사 2024(제조업) 설문지.pdf (p.1)"
+   },
+   "direction_check": {
+    "original": [],
+    "english": []
+   },
+   "tex_patterns": [
+    "approval no\\.? 395001|approved national statistic",
+    "Oslo Manual",
+    "since 1996",
+    "Gallup Korea"
+   ],
+   "status": "verified",
+   "note": "The questionnaire names '통계청' as the approving agency (2024 wording). The agency's current name as printed on its website is 국가데이터처 (see BDS-SOURCE); do not write 'Statistics Korea' and '국가데이터처' as the same body without a primary statement of the reorganisation — [UNVERIFIED] as of 2026-11-10."
+  },
+  {
+   "id": "BDS-DEFINITIONS",
+   "claim_en": "In the Business Demography Statistics, active enterprises in year t are enterprises with annual sales or regular workers during 1 January–31 December of t; birth enterprises are enterprises newly recorded in t; the enterprise birth rate is births divided by active enterprises times 100.",
+   "quote_original": "In 2024 (Jan. 1 ~ Dec. 31), the number of active enterprises with annual sales or regular workers was 7.642 million enterprises … Number of active enterprises (A) … Number of birth enterprises (B) … Enterprise birth rate (B/A*100) … 13.6 12.7 … 12.1",
+   "source": {
+    "type": "statistical agency press release (English edition)",
+    "title": "Business Demography Statistics in 2024",
+    "issuer": "국가데이터처 (web page title: '보도자료 | 새소식 : 국가데이터처'; contact: Enterprise Statistics Team, Economic Statistics Bureau)",
+    "date": "release 08:30 Oct. 23, 2025 (embargo 12:00 same day)",
+    "url": "https://mods.go.kr/boardDownload.es?bid=11731&list_no=439247&seq=3",
+    "file": "docs/sources/MODS_Business_Demography_Statistics_2024_press_release_EN_2025-10-23.pdf (4 pp; text extracted to .txt, lines 18-28, 77-79)",
+    "accessed": "2026-11-10",
+    "source_type": "primary"
+   },
+   "direction_check": {
+    "original": [
+     "B/A*100"
+    ],
+    "english": [
+     "births divided by active enterprises times 100"
+    ]
+   },
+   "tex_patterns": [
+    "birth rate",
+    "active enterprises"
+   ],
+   "status": "verified",
+   "note": "The release's own 2024 figures (7,642 thousand active, 922 thousand births, 12.1%) equal the KOSIS DT_6BD1101 PRD_DE=2024 전국 row (7,641,751; 922,413; 12.1) — this is how PRD_DE was confirmed to be the reference year. The Korean-language original press release was not retrieved (page lists only the English PDF); the precise Korean wording of '신생기업' is therefore quoted from KOSIS item labels (T02 신생, T04 신생률) and not paraphrased further."
+  },
+  {
+   "id": "BDS-SOURCE",
+   "claim_en": "Industry-level birth rates are taken from KOSIS table DT_6BD1101, '시도별 산업중분류별 기업 수(활동/신생/소멸)', Business Demography Statistics (KSIC 11th revision series, 2011–), national rows, reference years 2016–2025.",
+   "quote_original": "TBL_NM: 시도별 산업중분류별 기업 수(활동/신생/소멸); ITM: T01 활동, T02 신생, T03 소멸, T04 신생률, T05 소멸률; UNIT_NM: 개%; LST_CHN_DE (2025 row): 2026-10-21; list path J2_6 기업생멸행정통계 > J2_6_001 11차 개정(2011~) > J2_6_001_004 지역별",
+   "source": {
+    "type": "statistical database API response",
+    "title": "KOSIS OpenAPI statisticsParameterData / statisticsList (orgId 101)",
+    "issuer": "KOSIS (국가데이터처)",
+    "url": "https://kosis.kr/openapi/Param/statisticsParameterData.do?method=getList&...&orgId=101&tblId=DT_6BD1101",
+    "file": "data/provenance_entry_rates.json; data/entry_rates_industry_year.csv",
+    "accessed": "2026-11-10",
+    "source_type": "primary"
+   },
+   "direction_check": {
+    "original": [],
+    "english": []
+   },
+   "tex_patterns": [
+    "DT_6BD1101|Business Demography Statistics"
+   ],
+   "status": "verified"
+  }
+ ]
+}

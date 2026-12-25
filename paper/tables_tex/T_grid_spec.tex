@@ -1,0 +1,32 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{p{4.6cm} p{7.6cm} l}
+\toprule
+Parameter & Values & Count \\
+\midrule
+$K$ (stages) & 3, 4 & 2 \\
+$T$ (periods) & 3 & 1 \\
+$(x_{L0}, x_{F0})$ (start positions) & $K$ = 3: (2, 1), (2, 0), (1, 0); $K$ = 4: (2, 1), (2, 0), (1, 0), (3, 1), (3, 2) & 8 (3 + 5) \\
+$V$ (first prize) & 1 (normalisation) & 1 \\
+$W$ (second prize) & 0, 0.3, 0.6 & 3 \\
+$\lambda$ (prize multiplier after entry) & 0, 0.3, 0.6 & 3 \\
+$p_C$ (success probability, continue) & 0.35, 0.5 & 2 \\
+$p_A$ (success probability, accelerate) & 0.65, 0.85 & 2 \\
+$c_C$ (cost, continue) & 0.03, 0.08 & 2 \\
+$c_A$ (cost, accelerate) & $c_C \cdot (p_A / p_C) \cdot m$, $m \in \{1.3, 2\}$ (so $c_A / c_C > p_A / p_C$) & 2 \\
+\midrule
+$\theta$ (entry probability per period) & 0, 0.1, 0.2, 0.35, 0.5, 0.7 & 6 \\
+$\sigma$ (rival unpredictability) & 0, 0.1, 0.25, 0.4; two definitions for $\sigma > 0$ (obs noise, tremble) & 1 + 3 $\times$ 2 \\
+Equilibrium-selection rule & follower-preferred, leader-preferred, joint payoff (main) & 3 \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize The parameter points above the rule number 1,152 = 432 ($K$ = 3) + 720 ($K$ = 4): 8 start positions $\times$ 3 $\times$ 3 $\times$ 2 $\times$ 2 $\times$ 2 $\times$ 2 = 1,152; start positions with $x_{L0} \geq K$ are dropped, and every follower starts at least two stages from completion. Each point is solved at the 6 values of $\theta$, at $\sigma$ = 0 and at the 3 positive $\sigma$ values under each of the 2 definitions, under each of the 3 selection rules (145,152 solver rows). The $\theta$ comparative statics of Table 2 are taken at $\sigma$ = 0 under the main rule. }
+\end{document}

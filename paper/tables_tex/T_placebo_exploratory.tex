@@ -1,0 +1,31 @@
+\documentclass[varwidth=\maxdimen,border=4pt]{standalone}
+\usepackage{booktabs,array,fontspec}
+\usepackage{xeCJK}
+\setmainfont{Times New Roman}
+\setCJKmainfont{Apple SD Gothic Neo}
+\xeCJKsetup{CJKspace=true}
+\renewcommand{\arraystretch}{1.12}
+\begin{document}\footnotesize
+\newsavebox{\tb}\sbox{\tb}{%
+\begin{tabular}{p{7.4cm} r l r l}
+\toprule
+Test & Estimate & 95\% wild CI & $p$ (two-sided) & Status \\
+\midrule
+Placebo: demand hard to predict (ME6) $\times$ laggard $\to$ quit & +0.0023 & [-0.0077, +0.0113] & 0.645 & pre-registered placebo \\
+Placebo: demand hard to predict (ME6) $\times$ frontier $\to$ pre-emption & -0.0149 & [-0.0303, +0.0006] & 0.064 & pre-registered placebo \\
+Placebo: price rises lose customers (ME8) $\times$ laggard $\to$ quit & -0.0017 & [-0.0123, +0.0079] & 0.739 & pre-registered placebo \\
+Placebo: price rises lose customers (ME8) $\times$ frontier $\to$ pre-emption & -0.0052 & [-0.0193, +0.0084] & 0.453 & pre-registered placebo \\
+\midrule
+Threat $\times$ middle group $\to$ quit & +0.0105 & [-0.0025, +0.0215] & 0.100 & exploratory \\
+Threat $\times$ middle group $\to$ pre-emption & +0.0101 & [-0.0036, +0.0236] & 0.157 & exploratory \\
+Rival unpredictability (ME5) $\times$ no-staff group $\to$ quit & -0.0055 & [-0.0185, +0.0073] & 0.391 & exploratory \\
+Rival unpredictability (ME5) $\times$ above-median group $\to$ quit & -0.0183 & [-0.0324, -0.0061] & 0.020 & exploratory \\
+Rival unpredictability (ME5) $\times$ no-staff group $\to$ pre-emption & -0.0058 & [-0.0119, -0.0008] & 0.043 & exploratory \\
+Rival unpredictability (ME5) $\times$ above-median group $\to$ pre-emption & +0.0132 & [-0.0012, +0.0261] & 0.067 & exploratory \\
+Threat $\times$ above-median group $\to$ new-to-market product (manuf., selection-corrected) & +0.0076 & [-0.0144, +0.0270] & 0.465 & exploratory (N = 3,109) \\
+Threat $\times$ no-staff group $\to$ new-to-market product (manuf., selection-corrected) & +0.0219 & [-0.0241, +0.0661] & 0.355 & exploratory (N = 3,109) \\
+\bottomrule
+\end{tabular}}
+\usebox{\tb}
+\par\vspace{3pt}\parbox{\wd\tb}{\footnotesize Same specification as the main models. Wild cluster bootstrap-$t$ with 999 draws for the placebo rows and 299 for the exploratory rows; a zero exceedance count would print as $p <$ 0.001 and $p <$ 0.004 respectively. The placebo items are the within-wave residual of each item on the eight-item market-environment mean, standardised (the recipe of the registration text, as built by the registered script); the entry-threat treatment of the main models is instead the within-wave residual on the other seven items entered separately and is not re-standardised (Section 3.3). The rival-unpredictability rows use the within-wave residual of ME5 on the other seven items, not standardised, built by the same recipe as the treatment. Selection-corrected = two-step: a probit for being a product innovator among manufacturing firms on the group dummies, the treatment, the controls and the industry and wave dummies, whose inverse Mills ratio is added to the outcome model of new-to-market product innovation among product innovators; there is no exclusion restriction, so the correction is identified by the non-linearity of the probit alone. Exploratory tests were listed in the registration as exploratory and carry no decision. }
+\end{document}
